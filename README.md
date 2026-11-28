@@ -149,8 +149,9 @@ Ako sajt ikad ide na drugi hosting: objavljuje se samo sadržaj `public/`.
 **Polazno stanje (27. 11. 2026).** Za upit „animated tales" se takmiče dve TV serije sa Wikipedijom i
 IMDb-om (*Shakespeare: The Animated Tales*, 1992; *Animated Tales of the World*, 2001) i bar pet YouTube
 kanala koji se zovu tačno „Animated Tales" (`@AnimatedTales-v1d` sa 53,9K pratilaca, `@AnimatedTales-l5u`,
-`@AnimatedTales_123`, `@ScribbleStories-r4n` i naš `@AnimatedTales-r4r`); u YouTube pretrazi kanala naš je
-bio 20. Sajt nije izlazio ni na upit po imenu domena, svaka nepostojeća adresa je vraćala početnu sa 200
+`@AnimatedTales_123`, `@ScribbleStories-r4n` i naš `@AnimatedTales-r4r`, od 28. 11. 2026. `@AnimatedTalesHistory`);
+u YouTube pretrazi kanala naš je bio 20. Google je imao samo početnu (za „animated tales history" 28. 11. sajt
+je bio prvi, a kanal drugi, još sa starim opisom); svaka nepostojeća adresa je vraćala početnu sa 200
 (Pages bez `404.html` radi kao SPA), a `pages.dev` kopija je bila otvorena za indeksiranje.
 
 **Šta sajt sada nudi:**

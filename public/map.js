@@ -47,7 +47,7 @@
     var YT = AT.YT, esc = AT.esc, ext = AT.ext;
     var W = WORLD.w, H = WORLD.h;
     var ERAS = D.ERAS, REGIONS = D.REGIONS, EVENTS = D.EVENTS;
-    var SUB = YT + "@AnimatedTales-r4r?sub_confirmation=1";
+    var SUB = YT + "@AnimatedTalesHistory?sub_confirmation=1";
     var STORE_KEY = "at-tales-found";
     var reduce = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
 

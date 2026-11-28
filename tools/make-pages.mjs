@@ -25,7 +25,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const PUB = join(ROOT, "public");
 
 export const SITE = "https://animatedtales.mihailobuilds.com";
-export const CHANNEL = "https://www.youtube.com/@AnimatedTales-r4r";
+export const CHANNEL = "https://www.youtube.com/@AnimatedTalesHistory";
 const CHANNEL_ID = "UCAd2G0YVuAuTTxGFsaYIsLw";
 // Profili sa linkova kanala (YouTube → About), isti nalog. Kanal po ID-ju ide uz handle jer handle može
 // da se promeni, a ID nikad.
@@ -269,7 +269,7 @@ function footer(data) {
       <p class="f-head">Channel</p>
       <ul class="f-links">
         <li><a href="/">Animated Tales home</a></li>
-        <li><a href="${CHANNEL}" target="_blank" rel="noopener">YouTube channel</a></li>
+        <li><a href="${CHANNEL}" target="_blank" rel="noopener">Animated Tales on YouTube</a></li>
         <li><a href="${CHANNEL}/videos" target="_blank" rel="noopener">Videos</a></li>
         <li><a href="${CHANNEL}/shorts" target="_blank" rel="noopener">Shorts</a></li>
         <li><a href="${CHANNEL}?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></li>
