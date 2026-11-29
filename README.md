@@ -30,7 +30,7 @@ Brojevi u „ledger“ bloku (`index.html`, sekcija About), medalje „Where the
 lista delova u sekciji Series (Part 1–4 i najava kompilacije „The 12 Gods“) pišu se ručno.
 Redosled Shortova u sekciji Shorts je u `shortsOrder` na vrhu `main.js` (svi, najnoviji prvi); Short koji
 nije u toj listi se ne vidi na sajtu, iako je u `SHORTS`.
-Stanje je provereno prema YouTube-u 27. 11. 2026. (15 epizoda, 21 Short, 12 plejlisti).
+Stanje 29. 11. 2026: 16 epizoda, 22 Shorta, 12 plejlisti (na YouTube-u 16 + 23: El Dorado Short `Vb4cio3CA4M` još nije unet).
 
 **Posle svake izmene `data.js`** (nova epizoda, promenjen naslov, nova plejlista):
 
@@ -204,7 +204,7 @@ marathon `thumbnail.png`, sack-of-rome `night-when-rome-almost-fell/thumb.jpg`, 
 `thumbnail.png`, polynesian `Thumbnail2.jpeg`, harem-conspiracy `thumb.jpg`, croesus `thumb.png`.
 Za Týr lokalne verzije nema — uzet je `i.ytimg.com/vi/MZ5I5s2hapA/maxresdefault.jpg`.
 
-Thumbnaili za `greek-gods-4`, `hero-twins`, `substitute-king` i `el-dorado` su `i.ytimg.com/vi/<ID>/maxresdefault.jpg`
+Thumbnaili za `greek-gods-4`, `hero-twins`, `substitute-king`, `el-dorado` i `mansa-musa` su `i.ytimg.com/vi/<ID>/maxresdefault.jpg`
 (960x540, isti `scale/crop` kao gore; substitute-king je upoređen sa YouTube-om i poklapa se).
 
 Kadrovi galerije: kronos = `greek-gods-part-1/shot03.mp4` na 8. sekundi, gleipnir =

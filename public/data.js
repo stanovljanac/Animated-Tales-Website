@@ -56,7 +56,10 @@
       hook: "Hera threw her lame son off Olympus. He answered with a golden throne, and later with chains too fine for any god to see." },
     "e5QGFphahok": { thumb: "el-dorado", dur: "4:06", label: "Colombia · the Muisca",
       title: "From a Gilded Heir on a Raft to a Lost City on European Maps: The Story of El Dorado",
-      hook: "Before it was a lost city on European maps, El Dorado was a man: a Muisca heir dusted with gold who threw gold into Lake Guatavita from a reed raft." }
+      hook: "Before it was a lost city on European maps, El Dorado was a man: a Muisca heir dusted with gold who threw gold into Lake Guatavita from a reed raft." },
+    "HadHCOi3_3E": { thumb: "mansa-musa", dur: "3:40", label: "Mali and Cairo · 1324",
+      title: "The King Who Gave Away So Much Gold That Cairo's Price Fell, or Did It?",
+      hook: "Mansa Musa, the king of Mali, would not kiss the ground before the sultan. Then he began to give, and one chronicler says the price of gold in Cairo stayed low for twelve years." }
   };
 
   var SHORTS = {
@@ -80,7 +83,8 @@
     "3I4feLCRJjg": "Before Attacking Persia, Croesus Tested the Oracles of the Ancient World",
     "SQWGCcpbR3s": "Croesus Had to Choose Between Waiting for Persia and Striking First",
     "CEVHoFV1ySs": "Damqi \"Ruled\" Assyria, Babylonia and All the Countries, Then Died in the King's Place",
-    "5n38G3QJn9M": "How the Maya Twins Greeted Every Lord of Death by Name"
+    "5n38G3QJn9M": "How the Maya Twins Greeted Every Lord of Death by Name",
+    "gZcaizyy3MU": "The Medieval Historian Who Counted What Mansa Musa's Gold Did to Cairo"
   };
 
   var FEATURED = ["_eKElXW9Hk4", "aE1EFPZLo3E", "MZ5I5s2hapA", "DBGWroAot-4", "NHMGOOVNNk0", "nUQkW9Umv8M"];
@@ -99,8 +103,8 @@
       blurb: "The night the Gauls walked into Rome, and how close the city came to ending there.",
       videos: ["_1h_EAjb_wk"], shorts: ["qAfoX8bUg_k"] },
     { id: "PLMwghrro-9SQ", chip: "Egypt", name: "Egypt Stories", emblem: "ankh",
-      blurb: "Pharaohs, palace plots and the papyrus records that survived them.",
-      videos: ["DBGWroAot-4"], shorts: ["2vnd3hiaP2U"] },
+      blurb: "Pharaohs, a palace plot and its papyrus records, and the gold a king of Mali brought to medieval Cairo.",
+      videos: ["DBGWroAot-4", "HadHCOi3_3E"], shorts: ["2vnd3hiaP2U", "gZcaizyy3MU"] },
     { id: "PLckjrsCMM-LY", chip: "China", name: "China History", emblem: "horse",
       blurb: "Han China and the long war for the horses of the Ferghana valley.",
       videos: ["NHMGOOVNNk0"], shorts: ["hAbpc4Q_14Q", "u9WZwX3Iktw"] },
@@ -121,7 +125,7 @@
       videos: ["ovdOrU00qX4"], shorts: ["CEVHoFV1ySs"] },
     { id: "PLEBO7vEBCib8", chip: "Kings", name: "Kings, Crowns & Conspiracies", emblem: "crown",
       blurb: "Thrones, the people who sat on them, and what it took to keep them alive.",
-      videos: ["ovdOrU00qX4"], shorts: [] }
+      videos: ["ovdOrU00qX4", "HadHCOi3_3E"], shorts: ["gZcaizyy3MU"] }
   ];
 
   // ---------------------------------------------------------------------------
@@ -248,7 +252,13 @@
     { id: "el-dorado", name: "El Dorado", place: "Lake Guatavita, Colombia (the Muisca highlands)",
       lat: 4.98, lon: -73.78, year: 1537, region: "americas", claim: "debate",
       text: "The chronicler Juan Rodríguez Freyle, writing in 1636, tells of a Muisca heir dusted with gold who threw gold and emeralds into Lake Guatavita from a reed raft. The Spaniards who reached these highlands in 1537 never saw the ceremony, and historians still argue whether it happened as told. The name El Dorado moved on to a lost city on European maps.",
-      videos: ["e5QGFphahok"], shorts: [] }
+      videos: ["e5QGFphahok"], shorts: [] },
+
+    // The story happens in Cairo, so the pin is there (region near-east), not in Mali.
+    { id: "mansa-musa", name: "Mansa Musa in Cairo", place: "Cairo, Egypt (a king of Mali on his way to Mecca)",
+      lat: 30.04, lon: 31.24, year: 1324, region: "near-east", claim: "debate",
+      text: "In 1324 Mansa Musa, the ruler of Mali, stopped in Cairo on his pilgrimage to Mecca and gave away gold. The historian al-Umari wrote that its price stayed low for about twelve years. Al-Maqrizi gives a different figure, and a modern study of exchange rates finds changes within the normal swings of the time.",
+      videos: ["HadHCOi3_3E"], shorts: ["gZcaizyy3MU"] }
   ];
 
   // The three kinds of claim, worded as in the "How it's made" section.
