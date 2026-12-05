@@ -30,7 +30,8 @@ Brojevi u „ledger“ bloku (`index.html`, sekcija About), medalje „Where the
 lista delova u sekciji Series (Part 1–4 i najava kompilacije „The 12 Gods“) pišu se ručno.
 Redosled Shortova u sekciji Shorts je u `shortsOrder` na vrhu `main.js` (svi, najnoviji prvi); Short koji
 nije u toj listi se ne vidi na sajtu, iako je u `SHORTS`.
-Stanje 29. 11. 2026: 16 epizoda, 22 Shorta, 12 plejlisti (na YouTube-u 16 + 23: El Dorado Short `Vb4cio3CA4M` još nije unet).
+Stanje 5. 12. 2026: 17 epizoda, 23 Shorta, 12 plejlisti (na YouTube-u 17 + 25 = 42: El Dorado Short `Vb4cio3CA4M` još nije
+unet, a `B0zRK9RlwdA` je drugi primerak Croesus Shorta `3I4feLCRJjg`, isti naslov i 53 s, pa nije unet).
 
 **Posle svake izmene `data.js`** (nova epizoda, promenjen naslov, nova plejlista):
 
@@ -65,7 +66,9 @@ Hero je interaktivna ručno crtana mapa sveta: pin je mesto gde se priča iz vid
 počinje kao baner kanala; povremeno se podigne 15 do 18% od dna, da se vidi da se povlači, a klik
 ili tap ga povlači nagore i otkriva mapu (link sa `?tale=`, `?era=` ili `?region=` preskače baner).
 Tek tada se pod ploču dodaje red regija i dugme „Random tale”. Regije su Greece, Italy, Egypt & Near East,
-The North, Asia, Pacific i The Americas (Maje u Gvatemali i El Dorado u Kolumbiji; u nju ide svaka priča iz Amerika). Svet se
+The North, Asia, Pacific, The Americas (Maje u Gvatemali i El Dorado u Kolumbiji; u nju ide svaka priča iz Amerika) i
+Australia (Emu War, Campion; ceo kontinent, odvojeno od Pacifika). Medalje „realms“ su i dalje 10: Australija je
+spojena sa Pacifikom u medalju „Oceania“. Svet se
 vidi kao po jedan pečat po regiji sa brojem priča; klik leti kamerom u regiju, gde je svaka priča
 poseban pin. Traka doba (Myth & Legend, Ancient World, Classical Antiquity, Middle Ages, Modern Era)
 boji pinove i menja izgled mape; pin otvara svitak sa videima, Shorts i oznakom vrste tvrdnje
@@ -109,7 +112,8 @@ projekcija Natural Earth 1 rotirana na 50°E (Mediteran levo od sredine, ceo Pac
 desnoj strani), fin detalj samo u Egeju i na ostrvima Pacifika. Okviri regija i zone detalja
 (`ZONES` u generatoru) moraju da se poklapaju: nova regija sa većim okvirom traži i finiju obalu tamo,
 inače se na zumu vide grubi poligoni (zona za regiju The Americas dodata 22. 11. 2026.,
-+11 KB; 27. 11. 2026. proširena do ekvatora zbog Kolumbije i preimenovana u `americas`, +6 KB). Zavisnosti se instaliraju van repoa:
++11 KB; 27. 11. 2026. proširena do ekvatora zbog Kolumbije i preimenovana u `americas`, +6 KB; zona `australia`
+[108, -46, 158, -8] dodata 5. 12. 2026., +17,6 KB, pre toga provereno da generator bez izmena daje bajt-identičan fajl). Zavisnosti se instaliraju van repoa:
 
 ```
 mkdir /tmp/geo && cd /tmp/geo && npm init -y
@@ -204,7 +208,7 @@ marathon `thumbnail.png`, sack-of-rome `night-when-rome-almost-fell/thumb.jpg`, 
 `thumbnail.png`, polynesian `Thumbnail2.jpeg`, harem-conspiracy `thumb.jpg`, croesus `thumb.png`.
 Za Týr lokalne verzije nema — uzet je `i.ytimg.com/vi/MZ5I5s2hapA/maxresdefault.jpg`.
 
-Thumbnaili za `greek-gods-4`, `hero-twins`, `substitute-king`, `el-dorado` i `mansa-musa` su `i.ytimg.com/vi/<ID>/maxresdefault.jpg`
+Thumbnaili za `greek-gods-4`, `hero-twins`, `substitute-king`, `el-dorado`, `mansa-musa` i `emu-war` su `i.ytimg.com/vi/<ID>/maxresdefault.jpg`
 (960x540, isti `scale/crop` kao gore; substitute-king je upoređen sa YouTube-om i poklapa se).
 
 Kadrovi galerije: kronos = `greek-gods-part-1/shot03.mp4` na 8. sekundi, gleipnir =

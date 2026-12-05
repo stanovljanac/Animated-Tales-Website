@@ -59,7 +59,10 @@
       hook: "Before it was a lost city on European maps, El Dorado was a man: a Muisca heir dusted with gold who threw gold into Lake Guatavita from a reed raft." },
     "HadHCOi3_3E": { thumb: "mansa-musa", dur: "3:40", label: "Mali and Cairo · 1324",
       title: "The King Who Gave Away So Much Gold That Cairo's Price Fell, or Did It?",
-      hook: "Mansa Musa, the king of Mali, would not kiss the ground before the sultan. Then he began to give, and one chronicler says the price of gold in Cairo stayed low for twelve years." }
+      hook: "Mansa Musa, the king of Mali, would not kiss the ground before the sultan. Then he began to give, and one chronicler says the price of gold in Cairo stayed low for twelve years." },
+    "T1dXXCCkmfI": { thumb: "emu-war", dur: "3:32", label: "Western Australia · 1932",
+      title: "The Emu War: Australia Sent Machine Guns Against Birds. Who Won?",
+      hook: "Veteran wheat farmers, facing as many as twenty thousand emus by one count, asked the army for machine guns. Two Lewis guns came, and nobody could agree on how many birds they hit." }
   };
 
   var SHORTS = {
@@ -84,7 +87,8 @@
     "SQWGCcpbR3s": "Croesus Had to Choose Between Waiting for Persia and Striking First",
     "CEVHoFV1ySs": "Damqi \"Ruled\" Assyria, Babylonia and All the Countries, Then Died in the King's Place",
     "5n38G3QJn9M": "How the Maya Twins Greeted Every Lord of Death by Name",
-    "gZcaizyy3MU": "The Medieval Historian Who Counted What Mansa Musa's Gold Did to Cairo"
+    "gZcaizyy3MU": "The Medieval Historian Who Counted What Mansa Musa's Gold Did to Cairo",
+    "hKaTreeUIps": "Why Did Australian Farmers Ask the Army for Machine Guns in 1932? War against 20,000 Emus"
   };
 
   var FEATURED = ["_eKElXW9Hk4", "aE1EFPZLo3E", "MZ5I5s2hapA", "DBGWroAot-4", "NHMGOOVNNk0", "nUQkW9Umv8M"];
@@ -112,8 +116,8 @@
       blurb: "Things that look impossible for their time, and what is actually known about them.",
       videos: ["_eKElXW9Hk4", "Mrai30wItZI", "e5QGFphahok"], shorts: ["Ci5iIipPjEk"] },
     { id: "PLJV7xQyHhydw", chip: "Battles", name: "History Battles", emblem: "helmet",
-      blurb: "Armies, decisions and what they cost.",
-      videos: ["NHMGOOVNNk0", "nUQkW9Umv8M"], shorts: ["hAbpc4Q_14Q", "u9WZwX3Iktw"] },
+      blurb: "Armies, decisions and what they cost: Marathon, the Han war for horses, and the machine guns Australia sent against the emus.",
+      videos: ["T1dXXCCkmfI", "NHMGOOVNNk0", "nUQkW9Umv8M"], shorts: ["hKaTreeUIps", "hAbpc4Q_14Q", "u9WZwX3Iktw"] },
     { id: "PLA7y22Sz8NpI", chip: "Americas", name: "Ancient Americas", emblem: "pyramid",
       blurb: "Myths and histories from the Americas: the Maya hero twins of the Popol Vuh, and the gilded man of Lake Guatavita who became El Dorado.",
       videos: ["nxcTrVYjtcg", "e5QGFphahok"], shorts: ["5n38G3QJn9M"] },
@@ -184,7 +188,8 @@
     { id: "north",     name: "The North",            chip: "The North",        fit: [2.0, 55.5, 19.0, 67.5],    seal: [9.5, 62.0] },
     { id: "asia",      name: "Central & East Asia",  chip: "Asia",             fit: [44.0, 10.0, 126.0, 52.0],  seal: [72.0, 41.0] },
     { id: "pacific",   name: "The Pacific",          chip: "Pacific",          fit: [164.0, -33.0, -133.0, -1.0], seal: [-166.0, -15.0] },
-    { id: "americas",  name: "The Americas",         chip: "Americas",         fit: [-108.0, 2.0, -62.0, 23.0], seal: [-90.0, 17.0] }
+    { id: "americas",  name: "The Americas",         chip: "Americas",         fit: [-108.0, 2.0, -62.0, 23.0], seal: [-90.0, 17.0] },
+    { id: "australia", name: "Australia",            chip: "Australia",        fit: [113.0, -38.0, 154.0, -12.0], seal: [134.0, -25.0] }
   ];
 
   var EVENTS = [
@@ -258,7 +263,14 @@
     { id: "mansa-musa", name: "Mansa Musa in Cairo", place: "Cairo, Egypt (a king of Mali on his way to Mecca)",
       lat: 30.04, lon: 31.24, year: 1324, region: "near-east", claim: "debate",
       text: "In 1324 Mansa Musa, the ruler of Mali, stopped in Cairo on his pilgrimage to Mecca and gave away gold. The historian al-Umari wrote that its price stayed low for about twelve years. Al-Maqrizi gives a different figure, and a modern study of exchange rates finds changes within the normal swings of the time.",
-      videos: ["HadHCOi3_3E"], shorts: ["gZcaizyy3MU"] }
+      videos: ["HadHCOi3_3E"], shorts: ["gZcaizyy3MU"] },
+
+    // Campion, where Meredith's detachment arrived on 2 November 1932; the farms around Chandler and Walgoolan
+    // are close by. `debate`: the pin's text is about the tally, which historians doubt.
+    { id: "emu-war", name: "The Emu War", place: "Campion, the wheatbelt of Western Australia",
+      lat: -31.03, lon: 118.5, year: 1932, region: "australia", claim: "debate",
+      text: "In November 1932 Major Meredith brought two soldiers, two Lewis guns and ten thousand rounds to the wheat farms around Campion, where veteran farmers were losing their crops to emus. His report claimed 986 birds for 9,860 rounds, exactly ten each, and historians doubt it. A bounty paid since 1923 recorded 57,034 claims in six months of 1934.",
+      videos: ["T1dXXCCkmfI"], shorts: ["hKaTreeUIps"] }
   ];
 
   // The three kinds of claim, worded as in the "How it's made" section.

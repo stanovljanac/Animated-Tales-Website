@@ -49,6 +49,9 @@ const ZONES = [
   { box: [-180, -40, -128, 6], m: 100, name: 'pacific-east' },
   // Americas: od Meksika do ekvatora, da i Kolumbija (El Dorado, 27. 11. 2026) ima finu obalu; bilo [-110, 5, -72, 28].
   { box: [-112, -4, -58, 28], m: 45, name: 'americas' },
+  // Australija (Emu War, Campion, 5. 12. 2026): ceo kontinent sa Tasmanijom, isti množilac kao Amerike jer je
+  // okvir regije približno iste širine; istok staje na 158°E da se ne seče sa pacific-west (160°E).
+  { box: [108, -46, 158, -8], m: 45, name: 'australia' },
   { box: [-12, 26, 52, 73], m: 45, name: 'europe-near-east' },
   { box: [44, 8, 130, 54], m: 6, name: 'asia' },
 ];
