@@ -8,7 +8,7 @@ izvor istine je ovaj repo, artifact se više ne ažurira.
 
 ```
 public/         sve što se objavljuje (index.html, styles.css, data.js, main.js, map.js, map-world.js, img/, media/,
-                robots.txt, _headers, 404.html, sitemap.xml, episodes/<slug>/, IndexNow ključ <32 hex>.txt)
+                robots.txt, _headers, 404.html, sitemap.xml, episodes/<slug>/, privacy/, IndexNow ključ <32 hex>.txt)
 tools/          alati koji se ne objavljuju: make-world.mjs (geometrija mape), make-pages.mjs (stranice epizoda,
                 sitemap, 404), youtube-meta.mjs (snimak YouTube podataka u youtube.json), indexnow.mjs
 wrangler.jsonc  Cloudflare Pages objavljuje public/ kao statičan sajt, bez instalacije i builda
@@ -16,6 +16,12 @@ wrangler.jsonc  Cloudflare Pages objavljuje public/ kao statičan sajt, bez inst
 
 `public/episodes/`, `public/404.html`, `public/sitemap.xml` i delovi `index.html` između oznaka
 `<!-- gen:… -->` su generisani (`tools/make-pages.mjs`) i ne menjaju se rukom.
+
+`public/privacy/index.html` je pisan rukom (7. 12. 2026): politika privatnosti za Google prijavu alata kanala
+(Google Auth Platform → *Branding* traži privacy URL i link sa početne; link „Privacy" je u footeru početne i svih
+generisanih stranica). Opisuje šta alati iz repoa Animated Tales stvarno rade (`yt-stats`, `yt-publish`,
+`disk --backup`, `localize`); kad se neki promeni, menja se i ova stranica. Pre prve objave vlasnik upisuje kontakt
+adresu umesto `[contact address]`. U Branding ide adresa sa kosom crtom na kraju (`…/privacy/`), bez preusmerenja.
 
 U footeru su dva claude.ai artifacta, oba podeljena javno („anyone with the link“): Episode guide
 <https://claude.ai/artifact/LVzUMeZakKPLHX2GDDSMkg> i artifact verzija ovog sajta (gore). Ako se
