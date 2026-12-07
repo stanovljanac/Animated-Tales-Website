@@ -282,6 +282,7 @@ function footer(data) {
   </div>
   <div class="wrap fine">
     <p>AI tools are used in production: research drafts, narration voice, illustration and animation. Every story is chosen and reviewed by a person.</p>
+    <p><a class="quiet" href="/privacy/">Privacy</a></p>
   </div>
 </footer>`;
 }

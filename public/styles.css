@@ -941,6 +941,7 @@ a.series-item:hover { transform: translateX(4px); box-shadow: -4px 0 0 var(--gol
 .ep-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(2rem, 1rem + 4vw, 4rem); margin-top: clamp(2rem, 1.5rem + 2vw, 3rem); align-items: start; }
 .ep-copy { display: grid; gap: 1rem; min-width: 0; }
 .ep-copy p { max-width: var(--measure); }
+.ep-copy ul { max-width: var(--measure); margin: 0; padding-left: 1.25rem; display: grid; gap: 0.75rem; }
 .ep-sub { font-family: var(--font-display); font-weight: 500; font-size: var(--step-3); line-height: 1.2; }
 .ep-copy .ep-sub:not(:first-child) { margin-top: 1rem; }
 .ep-chapters { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--ink); max-width: var(--measure); }

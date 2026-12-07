@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy | Animated Tales</title>
+<meta name="description" content="What this website and the Animated Tales channel tools do with data, including the Google data the channel tools use.">
+<link rel="canonical" href="https://animatedtales.mihailobuilds.com/privacy/">
+<meta name="theme-color" content="#ece1c6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151922" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Animated Tales">
+<meta property="og:url" content="https://animatedtales.mihailobuilds.com/privacy/">
+<meta property="og:title" content="Privacy">
+<meta property="og:description" content="What this website and the Animated Tales channel tools do with data, including the Google data the channel tools use.">
+<meta property="og:image" content="https://animatedtales.mihailobuilds.com/img/banner-1200.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="670">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/logo.jpg">
+<link rel="apple-touch-icon" href="/img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+SC:wght@500;700&display=swap">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<!-- Pisano rukom (nije iz tools/make-pages.mjs). Opisuje stvarno ponašanje alata u repou Animated Tales
+     (yt-stats, yt-publish, disk --backup, localize) na dan 7. 12. 2026; kad se alat promeni, menja se i ova stranica.
+     Kontakt adresu upisuje vlasnik pre objave (mesto je označeno sa [contact address]). -->
+
+<header class="nav" id="top">
+  <div class="nav-inner">
+    <a class="brand" href="/" aria-label="Animated Tales, home">
+      <img src="/img/logo.jpg" alt="" width="40" height="40">
+      <span>Animated Tales</span>
+    </a>
+    <nav aria-label="Sections">
+      <ul class="nav-links">
+        <li><a href="/#about">About</a></li>
+        <li><a href="/#episodes">Episodes</a></li>
+        <li><a href="/#how">How it's made</a></li>
+        <li><a href="/#shorts">Shorts</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-gold btn-small" href="https://www.youtube.com/@AnimatedTalesHistory?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
+  </div>
+</header>
+
+<main>
+<article class="band ep" aria-labelledby="pp-title">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <ol><li><a href="/">Animated Tales</a></li><li>Privacy</li></ol>
+    </nav>
+    <header class="ep-head">
+      <p class="eyebrow">Last updated 7 December 2026</p>
+      <h1 id="pp-title">Privacy</h1>
+      <p class="ep-hook">Animated Tales is a YouTube channel run by one person, the channel owner. This page covers this website and the
+        small set of tools the owner runs on their own computer to produce and manage the channel.</p>
+    </header>
+
+    <div class="ep-copy">
+      <h2 class="ep-sub">This website</h2>
+      <p>The site is a set of static pages hosted on Cloudflare Pages. It has no accounts, no forms, no advertising and no
+        analytics scripts, and it sets no cookies of its own.</p>
+      <p>Cloudflare, as the host, processes the technical data that every web request carries, such as your IP address and
+        browser type, to deliver and protect the site. Fonts load from Google Fonts, so your browser also contacts Google's
+        servers. Episode pages embed videos through youtube-nocookie.com and some pictures load from YouTube's image servers;
+        when you play a video, YouTube's own privacy policy applies.</p>
+      <p>The story map remembers which tales you have opened in your browser's local storage. That list stays on your device,
+        is never sent anywhere, and disappears when you clear this site's data.</p>
+
+      <h2 class="ep-sub">Google data used by the channel tools</h2>
+      <p>The channel tools sign in only to the owner's own Google account and work only with the owner's own channel. Nobody
+        else uses them, and they never ask anyone else for access.</p>
+      <ul>
+        <li><strong>YouTube data and analytics (read only).</strong> Statistics, video details and comments of the owner's own
+          channel. Only the owner reads them, and they are processed and stored on the owner's computer. Statistics that
+          anyone can already see on YouTube (views, likes and comment counts of public videos) are also kept in the project's
+          source code repository; private analytics and comments are not.</li>
+        <li><strong>YouTube uploads.</strong> The tool uploads the owner's own videos, with their subtitles, thumbnail and
+          translated titles and descriptions, and adds them to the owner's own playlists. Uploaded videos are labeled as
+          containing altered or synthetic content. The tool does not touch anyone else's content and does not delete
+          anything.</li>
+        <li><strong>Google Drive.</strong> Backup copies of the owner's own production files go to the owner's own Drive. The
+          tool can see only the files it created itself, not anything else in that Drive.</li>
+        <li><strong>Gemini API (Google AI Studio).</strong> For an episode that is about to be published, its title,
+          description and subtitles are sent to Gemini to translate them into Spanish, Portuguese and Hindi and to check the
+          translations. Short excerpts of the episode's video clips may also be sent to check them against the plan for
+          each shot. This uses Gemini's free tier, under which Google may use the content to improve its products and people
+          may review it, so only material that becomes public anyway is sent.</li>
+      </ul>
+      <p>Never sent to Gemini or to anyone else: API keys, sign-in tokens, analytics files, comments, unpublished scripts and
+        research notes. Keys and sign-in tokens are stored only on the owner's computer, outside the source code
+        repository, and are used only to call Google's own services.</p>
+
+      <h2 class="ep-sub">Sharing</h2>
+      <p>Google user data is not sold, not used for advertising and not shared with other people. The use and transfer of
+        information received from Google APIs adheres to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API
+        Services User Data Policy</a>, including the Limited Use requirements.</p>
+      <p>The channel tools use YouTube API Services. See the
+        <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a> and the
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+
+      <h2 class="ep-sub">Revoking access and deleting data</h2>
+      <p>Access granted to the channel tools can be revoked at any time at
+        <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>;
+        after that they can no longer read or change anything. Data the tools stored is deleted by removing the files from
+        the owner's computer, and backups by removing them from the owner's Drive.</p>
+
+      <h2 class="ep-sub">Contact</h2>
+      <p>Questions about this page: [contact address].</p>
+    </div>
+  </div>
+</article>
+</main>
+
+<footer class="footer band">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <img src="/img/logo.jpg" alt="" width="56" height="56" loading="lazy">
+      <div>
+        <p class="f-name">Animated Tales</p>
+        <p class="f-tag">History and myth, hand-drawn.</p>
+      </div>
+    </div>
+    <div>
+      <p class="f-head">Channel</p>
+      <ul class="f-links">
+        <li><a href="/">Animated Tales home</a></li>
+        <li><a href="https://www.youtube.com/@AnimatedTalesHistory" target="_blank" rel="noopener">Animated Tales on YouTube</a></li>
+        <li><a href="https://www.youtube.com/@AnimatedTalesHistory/videos" target="_blank" rel="noopener">Videos</a></li>
+        <li><a href="https://www.youtube.com/@AnimatedTalesHistory/shorts" target="_blank" rel="noopener">Shorts</a></li>
+        <li><a href="https://www.youtube.com/@AnimatedTalesHistory?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap fine">
+    <p>AI tools are used in production: research drafts, narration voice, illustration and animation. Every story is chosen and reviewed by a person.</p>
+  </div>
+</footer>
+</body>
+</html>
