@@ -20,8 +20,8 @@ wrangler.jsonc  Cloudflare Pages objavljuje public/ kao statičan sajt, bez inst
 `public/privacy/index.html` je pisan rukom (7. 12. 2026): politika privatnosti za Google prijavu alata kanala
 (Google Auth Platform → *Branding* traži privacy URL i link sa početne; link „Privacy" je u footeru početne i svih
 generisanih stranica). Opisuje šta alati iz repoa Animated Tales stvarno rade (`yt-stats`, `yt-publish`,
-`disk --backup`, `localize`); kad se neki promeni, menja se i ova stranica. Pre prve objave vlasnik upisuje kontakt
-adresu umesto `[contact address]`. U Branding ide adresa sa kosom crtom na kraju (`…/privacy/`), bez preusmerenja.
+`disk --backup`, `localize`, a od 9. 12. i bot za komentare `yt-reply`); kad se neki promeni, menja se i ova stranica.
+Kontakt je YouTube kanal (9. 12.), jer se vlasnikova adresa ne objavljuje bez njegovog izričitog odobrenja. U Branding ide adresa sa kosom crtom na kraju (`…/privacy/`), bez preusmerenja.
 
 U footeru su dva claude.ai artifacta, oba podeljena javno („anyone with the link“): Episode guide
 <https://claude.ai/artifact/LVzUMeZakKPLHX2GDDSMkg> i artifact verzija ovog sajta (gore). Ako se

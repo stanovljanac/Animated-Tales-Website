@@ -26,8 +26,9 @@
 </head>
 <body>
 <!-- Pisano rukom (nije iz tools/make-pages.mjs). Opisuje stvarno ponašanje alata u repou Animated Tales
-     (yt-stats, yt-publish, disk --backup, localize) na dan 7. 12. 2026; kad se alat promeni, menja se i ova stranica.
-     Kontakt adresu upisuje vlasnik pre objave (mesto je označeno sa [contact address]). -->
+     (yt-stats, yt-publish, disk --backup, localize, yt-reply) na dan 9. 12. 2026; kad se alat promeni, menja se i ova
+     stranica. Bot za komentare (yt-reply) dopisan 9. 12. 2026, pre prvog prolaza. Kontakt je YouTube kanal, jer se
+     vlasnikova adresa ne objavljuje bez njegovog izričitog odobrenja; vlasnik ga sme zameniti adresom. -->
 
 <header class="nav" id="top">
   <div class="nav-inner">
@@ -54,10 +55,10 @@
       <ol><li><a href="/">Animated Tales</a></li><li>Privacy</li></ol>
     </nav>
     <header class="ep-head">
-      <p class="eyebrow">Last updated 7 December 2026</p>
+      <p class="eyebrow">Last updated 9 December 2026</p>
       <h1 id="pp-title">Privacy</h1>
       <p class="ep-hook">Animated Tales is a YouTube channel run by one person, the channel owner. This page covers this website and the
-        small set of tools the owner runs on their own computer to produce and manage the channel.</p>
+        small set of tools the owner uses to produce and manage the channel.</p>
     </header>
 
     <div class="ep-copy">
@@ -72,8 +73,9 @@
         is never sent anywhere, and disappears when you clear this site's data.</p>
 
       <h2 class="ep-sub">Google data used by the channel tools</h2>
-      <p>The channel tools sign in only to the owner's own Google account and work only with the owner's own channel. Nobody
-        else uses them, and they never ask anyone else for access.</p>
+      <p>The channel tools sign in only to the owner's own Google accounts (the channel's account and the account of its
+        reply bot, Animated Tales Bot) and work only with the owner's own channel. Nobody else uses them, and they never ask
+        anyone else for access.</p>
       <ul>
         <li><strong>YouTube data and analytics (read only).</strong> Statistics, video details and comments of the owner's own
           channel. Only the owner reads them, and they are processed and stored on the owner's computer. Statistics that
@@ -90,13 +92,22 @@
           translations. Short excerpts of the episode's video clips may also be sent to check them against the plan for
           each shot. This uses Gemini's free tier, under which Google may use the content to improve its products and people
           may review it, so only material that becomes public anyway is sent.</li>
+        <li><strong>Comment replies (Animated Tales Bot).</strong> Once a night, the owner's separate bot account reads the
+          new public comments on the channel's own videos and replies to some of them, answering only from the channel's own
+          FAQ and episode notes. The text of each new comment, without the commenter's name or channel, is sent to Claude by
+          Anthropic to draft the reply; the account it runs under has model training turned off. The job runs on GitHub
+          Actions. It keeps only the IDs of the comments it has handled and the time, in the project's public source code
+          repository, and stores no comment text and no details about the people who wrote them. Every reply says that it
+          was generated automatically.</li>
       </ul>
-      <p>Never sent to Gemini or to anyone else: API keys, sign-in tokens, analytics files, comments, unpublished scripts and
-        research notes. Keys and sign-in tokens are stored only on the owner's computer, outside the source code
-        repository, and are used only to call Google's own services.</p>
+      <p>Never sent to Gemini: comments, analytics files, unpublished scripts and research notes. Never sent to anyone: API
+        keys, sign-in tokens and private analytics. Keys and sign-in tokens are kept outside the source code repository, on
+        the owner's computer and, for the reply bot only, in GitHub's encrypted secrets, and are used only to call the
+        services they belong to.</p>
 
       <h2 class="ep-sub">Sharing</h2>
-      <p>Google user data is not sold, not used for advertising and not shared with other people. The use and transfer of
+      <p>Google user data is not sold, not used for advertising and not shared with other people. The one transfer is the
+        comment text described above, sent to Anthropic only to draft a reply. The use and transfer of
         information received from Google APIs adheres to the
         <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API
         Services User Data Policy</a>, including the Limited Use requirements.</p>
@@ -111,7 +122,8 @@
         the owner's computer, and backups by removing them from the owner's Drive.</p>
 
       <h2 class="ep-sub">Contact</h2>
-      <p>Questions about this page: [contact address].</p>
+      <p>Questions about this page can be left as a comment on the
+        <a href="https://www.youtube.com/@AnimatedTalesHistory" target="_blank" rel="noopener">Animated Tales YouTube channel</a>.</p>
     </div>
   </div>
 </article>
