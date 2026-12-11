@@ -92,7 +92,9 @@
     "5n38G3QJn9M": "How the Maya Twins Greeted Every Lord of Death by Name",
     "gZcaizyy3MU": "The Medieval Historian Who Counted What Mansa Musa's Gold Did to Cairo",
     "hKaTreeUIps": "Why Did Australian Farmers Ask the Army for Machine Guns in 1932? War against 20,000 Emus",
-    "pAxDHruyTE0": "The Greek Gods in Under a Minute: Zeus, Poseidon, Hades, Hera, Athena, Aphrodite, and Six More"
+    "pAxDHruyTE0": "The Greek Gods in Under a Minute: Zeus, Poseidon, Hades, Hera, Athena, Aphrodite, and Six More",
+    "Vb4cio3CA4M": "The Man Who Wrote Down El Dorado Went Hunting for Gold Himself",
+    "EGkDfh1oqdk": "Hermes Said He Would Take Three Times as Many Chains, With Every God Looking On"
   };
 
   var FEATURED = ["_eKElXW9Hk4", "aE1EFPZLo3E", "MZ5I5s2hapA", "DBGWroAot-4", "NHMGOOVNNk0", "nUQkW9Umv8M"];
@@ -100,7 +102,7 @@
   var PLAYLISTS = [
     { id: "PLCYDtXyl-EcU", chip: "Greek Mythology", name: "Greek Mythology", emblem: "bolt",
       blurb: "The Greek Gods series in order: the lottery for the universe, the three sisters, the gods born against the odds, the net that caught the god of war, and all four parts as one story.",
-      videos: ["aE1EFPZLo3E", "asH-WNx94kA", "tCUBTJ4WTFU", "JQyt0JaRJ8Q", "IU1ZoHmM86U"], shorts: ["ya6UUlhU648", "cU085EwoFs8", "IGr4Zwxyetk", "VIWp3jvBtwo", "Pk5ssjyOLN8", "HqpnbC-z_VU", "jyWoxvOcqgM", "g2bzPMek2kM", "pXAqkOXhptQ", "pAxDHruyTE0"] },
+      videos: ["aE1EFPZLo3E", "asH-WNx94kA", "tCUBTJ4WTFU", "JQyt0JaRJ8Q", "IU1ZoHmM86U"], shorts: ["ya6UUlhU648", "cU085EwoFs8", "IGr4Zwxyetk", "VIWp3jvBtwo", "Pk5ssjyOLN8", "HqpnbC-z_VU", "jyWoxvOcqgM", "g2bzPMek2kM", "pXAqkOXhptQ", "EGkDfh1oqdk", "pAxDHruyTE0"] },
     { id: "PLfVGPcCCcFU8", chip: "Norse Mythology", name: "Norse Mythology", emblem: "wolf",
       blurb: "Gods, giants and the wolf who could only be held by a ribbon.",
       videos: ["MZ5I5s2hapA"], shorts: ["BSsP9n2tbSc"] },
@@ -118,13 +120,13 @@
       videos: ["NHMGOOVNNk0"], shorts: ["hAbpc4Q_14Q", "u9WZwX3Iktw"] },
     { id: "PLCJ0-2X4_lHM", chip: "Mysteries", name: "Ancient Mysteries & Discoveries", emblem: "compass",
       blurb: "Things that look impossible for their time, and what is actually known about them.",
-      videos: ["_eKElXW9Hk4", "Mrai30wItZI", "e5QGFphahok"], shorts: ["Ci5iIipPjEk"] },
+      videos: ["_eKElXW9Hk4", "Mrai30wItZI", "e5QGFphahok"], shorts: ["Ci5iIipPjEk", "Vb4cio3CA4M"] },
     { id: "PLJV7xQyHhydw", chip: "Battles", name: "History Battles", emblem: "helmet",
       blurb: "Armies, decisions and what they cost: Marathon, the Han war for horses, and the machine guns Australia sent against the emus.",
       videos: ["T1dXXCCkmfI", "NHMGOOVNNk0", "nUQkW9Umv8M"], shorts: ["hKaTreeUIps", "hAbpc4Q_14Q", "u9WZwX3Iktw"] },
     { id: "PLA7y22Sz8NpI", chip: "Americas", name: "Ancient Americas", emblem: "pyramid",
       blurb: "Myths and histories from the Americas: the Maya hero twins of the Popol Vuh, and the gilded man of Lake Guatavita who became El Dorado.",
-      videos: ["nxcTrVYjtcg", "e5QGFphahok"], shorts: ["5n38G3QJn9M"] },
+      videos: ["nxcTrVYjtcg", "e5QGFphahok"], shorts: ["5n38G3QJn9M", "Vb4cio3CA4M"] },
     { id: "PLfrKqH2aX25Y", chip: "Underworld", name: "Underworld", emblem: "gate",
       blurb: "Journeys into the land of the dead, and the people and gods who went down on purpose.",
       videos: ["nxcTrVYjtcg"], shorts: ["5n38G3QJn9M"] },
@@ -133,7 +135,7 @@
       videos: ["ovdOrU00qX4"], shorts: ["CEVHoFV1ySs"] },
     { id: "PLEBO7vEBCib8", chip: "Kings", name: "Kings, Crowns & Conspiracies", emblem: "crown",
       blurb: "Thrones, the people who sat on them, and what it took to keep them alive.",
-      videos: ["ovdOrU00qX4", "HadHCOi3_3E"], shorts: ["gZcaizyy3MU"] }
+      videos: ["ovdOrU00qX4", "e5QGFphahok", "HadHCOi3_3E"], shorts: ["Vb4cio3CA4M", "gZcaizyy3MU"] }
   ];
 
   // ---------------------------------------------------------------------------
@@ -200,7 +202,7 @@
     { id: "greek-gods", name: "Greek Gods", place: "Mount Olympus, in Greek myth",
       lat: 40.09, lon: 22.36, myth: true, region: "greece", claim: "tradition",
       text: "Three brothers draw lots for the sky, the sea and the underworld, their sisters are left with marriage, the harvest and the hearth, the next generation, Athena, Apollo and Artemis, is born against the odds, and Hephaestus catches his wife and the god of war in a net of bronze chains. The series follows the Olympian family one generation at a time, and one longer film tells all four parts as a single story.",
-      videos: ["aE1EFPZLo3E", "asH-WNx94kA", "tCUBTJ4WTFU", "JQyt0JaRJ8Q", "IU1ZoHmM86U"], shorts: ["ya6UUlhU648", "cU085EwoFs8", "IGr4Zwxyetk", "VIWp3jvBtwo", "Pk5ssjyOLN8", "HqpnbC-z_VU", "jyWoxvOcqgM", "g2bzPMek2kM", "pXAqkOXhptQ", "pAxDHruyTE0"] },
+      videos: ["aE1EFPZLo3E", "asH-WNx94kA", "tCUBTJ4WTFU", "JQyt0JaRJ8Q", "IU1ZoHmM86U"], shorts: ["ya6UUlhU648", "cU085EwoFs8", "IGr4Zwxyetk", "VIWp3jvBtwo", "Pk5ssjyOLN8", "HqpnbC-z_VU", "jyWoxvOcqgM", "g2bzPMek2kM", "pXAqkOXhptQ", "EGkDfh1oqdk", "pAxDHruyTE0"] },
 
     { id: "tyr-and-fenrir", name: "Týr and Fenrir", place: "Scandinavia, in Norse myth",
       lat: 61.6, lon: 8.3, myth: true, region: "north", claim: "tradition",
@@ -261,7 +263,7 @@
     { id: "el-dorado", name: "El Dorado", place: "Lake Guatavita, Colombia (the Muisca highlands)",
       lat: 4.98, lon: -73.78, year: 1537, region: "americas", claim: "debate",
       text: "The chronicler Juan Rodríguez Freyle, writing in 1636, tells of a Muisca heir dusted with gold who threw gold and emeralds into Lake Guatavita from a reed raft. The Spaniards who reached these highlands in 1537 never saw the ceremony, and historians still argue whether it happened as told. The name El Dorado moved on to a lost city on European maps.",
-      videos: ["e5QGFphahok"], shorts: [] },
+      videos: ["e5QGFphahok"], shorts: ["Vb4cio3CA4M"] },
 
     // The story happens in Cairo, so the pin is there (region near-east), not in Mali.
     { id: "mansa-musa", name: "Mansa Musa in Cairo", place: "Cairo, Egypt (a king of Mali on his way to Mecca)",

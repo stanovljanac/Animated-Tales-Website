@@ -36,9 +36,8 @@ Brojevi u „ledger“ bloku (`index.html`, sekcija About), medalje „Where the
 lista delova u sekciji Series (Part 1–4 i saga sa sva četiri dela) pišu se ručno.
 Redosled Shortova u sekciji Shorts je u `shortsOrder` na vrhu `main.js` (svi, najnoviji prvi); Short koji
 nije u toj listi se ne vidi na sajtu, iako je u `SHORTS`.
-Stanje 11. 12. 2026: 18 epizoda, 24 Shorta, 12 plejlisti (na YouTube-u 18 + 27 = 45: El Dorado Short `Vb4cio3CA4M` i
-Hermesov Short uz Part 4 `EGkDfh1oqdk` (8. 12.) još nisu uneti, a `B0zRK9RlwdA` je drugi primerak Croesus Shorta
-`3I4feLCRJjg`, isti naslov i 53 s, pa nije unet). Saga (`IU1ZoHmM86U`, 15:51, slug `greek-gods-saga`) je u Series
+Stanje 11. 12. 2026: 18 epizoda, 26 Shortova, 12 plejlisti (na YouTube-u 18 + 27 = 45: jedini neunet je `B0zRK9RlwdA`,
+drugi primerak Croesus Shorta `3I4feLCRJjg`, isti naslov i 53 s). El Dorado je i u plejlisti Kings, kao na YouTube-u. Saga (`IU1ZoHmM86U`, 15:51, slug `greek-gods-saga`) je u Series
 umesto najave, na pinu Greek Gods kao peti video i u plejlisti Greek Mythology; njen Short je `pAxDHruyTE0` (naslov
 na YouTube-u završava dvotačkom, na sajtu bez nje).
 
