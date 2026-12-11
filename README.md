@@ -33,11 +33,14 @@ Svi podaci žive u `public/data.js` (`window.AT_DATA`): podaci o videima (ID, na
 članstvo u plejlistama, Shorts) i podaci mape (`ERAS`, `REGIONS`, `EVENTS`). Nova epizoda = jedan
 unos u `EPISODES`, njen ID u odgovarajućim `PLAYLISTS` i jedan događaj u `EVENTS` (vidi Mapa priča).
 Brojevi u „ledger“ bloku (`index.html`, sekcija About), medalje „Where the stories come from“ i
-lista delova u sekciji Series (Part 1–4 i najava kompilacije „The 12 Gods“) pišu se ručno.
+lista delova u sekciji Series (Part 1–4 i saga sa sva četiri dela) pišu se ručno.
 Redosled Shortova u sekciji Shorts je u `shortsOrder` na vrhu `main.js` (svi, najnoviji prvi); Short koji
 nije u toj listi se ne vidi na sajtu, iako je u `SHORTS`.
-Stanje 5. 12. 2026: 17 epizoda, 23 Shorta, 12 plejlisti (na YouTube-u 17 + 25 = 42: El Dorado Short `Vb4cio3CA4M` još nije
-unet, a `B0zRK9RlwdA` je drugi primerak Croesus Shorta `3I4feLCRJjg`, isti naslov i 53 s, pa nije unet).
+Stanje 11. 12. 2026: 18 epizoda, 24 Shorta, 12 plejlisti (na YouTube-u 18 + 27 = 45: El Dorado Short `Vb4cio3CA4M` i
+Hermesov Short uz Part 4 `EGkDfh1oqdk` (8. 12.) još nisu uneti, a `B0zRK9RlwdA` je drugi primerak Croesus Shorta
+`3I4feLCRJjg`, isti naslov i 53 s, pa nije unet). Saga (`IU1ZoHmM86U`, 15:51, slug `greek-gods-saga`) je u Series
+umesto najave, na pinu Greek Gods kao peti video i u plejlisti Greek Mythology; njen Short je `pAxDHruyTE0` (naslov
+na YouTube-u završava dvotačkom, na sajtu bez nje).
 
 **Posle svake izmene `data.js`** (nova epizoda, promenjen naslov, nova plejlista):
 
@@ -87,7 +90,7 @@ kopna i projekcija), CSS u sekciji `Story map` u `styles.css`. Bez JavaScript-a 
 baner kanala; ako `map.js` pukne, vraća se baner.
 
 **Pravilo: jedan video, jedan pin.** Pin je ono o čemu je video, i video se nikad ne pojavljuje na
-mapi dvaput. Jedan pin sme da drži više videa (Greek Gods ima dva dela). Ako se u videu pominje drugo
+mapi dvaput. Jedan pin sme da drži više videa (Greek Gods ima četiri dela i sagu). Ako se u videu pominje drugo
 mesto, to ide u tekst pina, ne u novi pin. Panel se otvara preko mape, sa strane suprotne od pina, i
 ne pomera kameru. Promena doba menja izgled odmah, uz prsten boje doba; mapa se ne preleće i ne
 prekriva.
@@ -214,7 +217,7 @@ marathon `thumbnail.png`, sack-of-rome `night-when-rome-almost-fell/thumb.jpg`, 
 `thumbnail.png`, polynesian `Thumbnail2.jpeg`, harem-conspiracy `thumb.jpg`, croesus `thumb.png`.
 Za Týr lokalne verzije nema — uzet je `i.ytimg.com/vi/MZ5I5s2hapA/maxresdefault.jpg`.
 
-Thumbnaili za `greek-gods-4`, `hero-twins`, `substitute-king`, `el-dorado`, `mansa-musa` i `emu-war` su `i.ytimg.com/vi/<ID>/maxresdefault.jpg`
+Thumbnaili za `greek-gods-4`, `hero-twins`, `substitute-king`, `el-dorado`, `mansa-musa`, `emu-war` i `greek-gods-saga` su `i.ytimg.com/vi/<ID>/maxresdefault.jpg`
 (960x540, isti `scale/crop` kao gore; substitute-king je upoređen sa YouTube-om i poklapa se).
 
 Kadrovi galerije: kronos = `greek-gods-part-1/shot03.mp4` na 8. sekundi, gleipnir =

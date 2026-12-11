@@ -62,7 +62,10 @@
       hook: "Mansa Musa, the king of Mali, would not kiss the ground before the sultan. Then he began to give, and one chronicler says the price of gold in Cairo stayed low for twelve years." },
     "T1dXXCCkmfI": { thumb: "emu-war", dur: "3:32", label: "Western Australia · 1932",
       title: "The Emu War: Australia Sent Machine Guns Against Birds. Who Won?",
-      hook: "Veteran wheat farmers, facing as many as twenty thousand emus by one count, asked the army for machine guns. Two Lewis guns came, and nobody could agree on how many birds they hit." }
+      hook: "Veteran wheat farmers, facing as many as twenty thousand emus by one count, asked the army for machine guns. Two Lewis guns came, and nobody could agree on how many birds they hit." },
+    "IU1ZoHmM86U": { thumb: "greek-gods-saga", dur: "15:51", label: "Greek Gods · All four parts",
+      title: "The Complete Saga of the 12 Greek Gods: Story of Zeus, Hera, Athena, Apollo, Aphrodite and 7 More",
+      hook: "A Titan swallowed his children so that none of them could overthrow him, and one got away. All four parts of the Greek Gods series in one story, from Cronus's prophecy to Hephaestus's net." }
   };
 
   var SHORTS = {
@@ -88,15 +91,16 @@
     "CEVHoFV1ySs": "Damqi \"Ruled\" Assyria, Babylonia and All the Countries, Then Died in the King's Place",
     "5n38G3QJn9M": "How the Maya Twins Greeted Every Lord of Death by Name",
     "gZcaizyy3MU": "The Medieval Historian Who Counted What Mansa Musa's Gold Did to Cairo",
-    "hKaTreeUIps": "Why Did Australian Farmers Ask the Army for Machine Guns in 1932? War against 20,000 Emus"
+    "hKaTreeUIps": "Why Did Australian Farmers Ask the Army for Machine Guns in 1932? War against 20,000 Emus",
+    "pAxDHruyTE0": "The Greek Gods in Under a Minute: Zeus, Poseidon, Hades, Hera, Athena, Aphrodite, and Six More"
   };
 
   var FEATURED = ["_eKElXW9Hk4", "aE1EFPZLo3E", "MZ5I5s2hapA", "DBGWroAot-4", "NHMGOOVNNk0", "nUQkW9Umv8M"];
 
   var PLAYLISTS = [
     { id: "PLCYDtXyl-EcU", chip: "Greek Mythology", name: "Greek Mythology", emblem: "bolt",
-      blurb: "The Greek Gods series in order: the lottery for the universe, the three sisters, the gods born against the odds, and the net that caught the god of war.",
-      videos: ["aE1EFPZLo3E", "asH-WNx94kA", "tCUBTJ4WTFU", "JQyt0JaRJ8Q"], shorts: ["ya6UUlhU648", "cU085EwoFs8", "IGr4Zwxyetk", "VIWp3jvBtwo", "Pk5ssjyOLN8", "HqpnbC-z_VU", "jyWoxvOcqgM", "g2bzPMek2kM", "pXAqkOXhptQ"] },
+      blurb: "The Greek Gods series in order: the lottery for the universe, the three sisters, the gods born against the odds, the net that caught the god of war, and all four parts as one story.",
+      videos: ["aE1EFPZLo3E", "asH-WNx94kA", "tCUBTJ4WTFU", "JQyt0JaRJ8Q", "IU1ZoHmM86U"], shorts: ["ya6UUlhU648", "cU085EwoFs8", "IGr4Zwxyetk", "VIWp3jvBtwo", "Pk5ssjyOLN8", "HqpnbC-z_VU", "jyWoxvOcqgM", "g2bzPMek2kM", "pXAqkOXhptQ", "pAxDHruyTE0"] },
     { id: "PLfVGPcCCcFU8", chip: "Norse Mythology", name: "Norse Mythology", emblem: "wolf",
       blurb: "Gods, giants and the wolf who could only be held by a ribbon.",
       videos: ["MZ5I5s2hapA"], shorts: ["BSsP9n2tbSc"] },
@@ -134,7 +138,7 @@
 
   // ---------------------------------------------------------------------------
   // Story map. One video, one pin: the pin marks what the video is MAINLY about, and a video is
-  // never on the map twice. One pin can hold several videos (Greek Gods has two parts).
+  // never on the map twice. One pin can hold several videos (Greek Gods has four parts and the saga).
   //
   // To add a tale: add the episode above, then one entry in EVENTS (or add the video ID to an
   // existing event). The era is computed from `year`, so it is never typed by hand; the region
@@ -195,8 +199,8 @@
   var EVENTS = [
     { id: "greek-gods", name: "Greek Gods", place: "Mount Olympus, in Greek myth",
       lat: 40.09, lon: 22.36, myth: true, region: "greece", claim: "tradition",
-      text: "Three brothers draw lots for the sky, the sea and the underworld, their sisters are left with marriage, the harvest and the hearth, the next generation, Athena, Apollo and Artemis, is born against the odds, and Hephaestus catches his wife and the god of war in a net of bronze chains. The series follows the Olympian family one generation at a time.",
-      videos: ["aE1EFPZLo3E", "asH-WNx94kA", "tCUBTJ4WTFU", "JQyt0JaRJ8Q"], shorts: ["ya6UUlhU648", "cU085EwoFs8", "IGr4Zwxyetk", "VIWp3jvBtwo", "Pk5ssjyOLN8", "HqpnbC-z_VU", "jyWoxvOcqgM", "g2bzPMek2kM", "pXAqkOXhptQ"] },
+      text: "Three brothers draw lots for the sky, the sea and the underworld, their sisters are left with marriage, the harvest and the hearth, the next generation, Athena, Apollo and Artemis, is born against the odds, and Hephaestus catches his wife and the god of war in a net of bronze chains. The series follows the Olympian family one generation at a time, and one longer film tells all four parts as a single story.",
+      videos: ["aE1EFPZLo3E", "asH-WNx94kA", "tCUBTJ4WTFU", "JQyt0JaRJ8Q", "IU1ZoHmM86U"], shorts: ["ya6UUlhU648", "cU085EwoFs8", "IGr4Zwxyetk", "VIWp3jvBtwo", "Pk5ssjyOLN8", "HqpnbC-z_VU", "jyWoxvOcqgM", "g2bzPMek2kM", "pXAqkOXhptQ", "pAxDHruyTE0"] },
 
     { id: "tyr-and-fenrir", name: "Týr and Fenrir", place: "Scandinavia, in Norse myth",
       lat: 61.6, lon: 8.3, myth: true, region: "north", claim: "tradition",
