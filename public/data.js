@@ -5,7 +5,7 @@
 
   // ---------------------------------------------------------------------------
   // Data. IDs, titles, lengths and playlist membership were checked against
-  // YouTube on 2026-11-27. Adding an episode is one entry here.
+  // YouTube on 2026-12-15. Adding an episode is one entry here.
   //
   // An episode that is finished but not yet published has `soon: true` and no real YouTube ID: use
   // a key such as "soon-<slug>". The site then shows "Coming soon" instead of a link. When it goes
@@ -65,7 +65,10 @@
       hook: "Veteran wheat farmers, facing as many as twenty thousand emus by one count, asked the army for machine guns. Two Lewis guns came, and nobody could agree on how many birds they hit." },
     "IU1ZoHmM86U": { thumb: "greek-gods-saga", dur: "15:51", label: "Greek Gods · All four parts",
       title: "The Complete Saga of the 12 Greek Gods: Story of Zeus, Hera, Athena, Apollo, Aphrodite and 7 More",
-      hook: "A Titan swallowed his children so that none of them could overthrow him, and one got away. All four parts of the Greek Gods series in one story, from Cronus's prophecy to Hephaestus's net." }
+      hook: "A Titan swallowed his children so that none of them could overthrow him, and one got away. All four parts of the Greek Gods series in one story, from Cronus's prophecy to Hephaestus's net." },
+    "8XpZAhOYXFk": { thumb: "buffalo-jump", dur: "6:03", label: "Alberta · Head-Smashed-In",
+      title: "Wolf Hides, a Lost Calf's Cry and a Hidden Cliff: The Buffalo Jump Hunt",
+      hook: "With no horse and no rifle, hunters on the northern Plains did not chase the bison. They persuaded the herd toward a hidden sandstone cliff." }
   };
 
   var SHORTS = {
@@ -94,7 +97,8 @@
     "hKaTreeUIps": "Why Did Australian Farmers Ask the Army for Machine Guns in 1932? War against 20,000 Emus",
     "pAxDHruyTE0": "The Greek Gods in Under a Minute: Zeus, Poseidon, Hades, Hera, Athena, Aphrodite, and Six More",
     "Vb4cio3CA4M": "The Man Who Wrote Down El Dorado Went Hunting for Gold Himself",
-    "EGkDfh1oqdk": "Hermes Said He Would Take Three Times as Many Chains, With Every God Looking On"
+    "EGkDfh1oqdk": "Hermes Said He Would Take Three Times as Many Chains, With Every God Looking On",
+    "NT7frMJDO1E": "How Hunters Moved a Bison Herd Without Chasing It"
   };
 
   var FEATURED = ["_eKElXW9Hk4", "aE1EFPZLo3E", "MZ5I5s2hapA", "DBGWroAot-4", "NHMGOOVNNk0", "nUQkW9Umv8M"];
@@ -125,8 +129,8 @@
       blurb: "Armies, decisions and what they cost: Marathon, the Han war for horses, and the machine guns Australia sent against the emus.",
       videos: ["T1dXXCCkmfI", "NHMGOOVNNk0", "nUQkW9Umv8M"], shorts: ["hKaTreeUIps", "hAbpc4Q_14Q", "u9WZwX3Iktw"] },
     { id: "PLA7y22Sz8NpI", chip: "Americas", name: "Ancient Americas", emblem: "pyramid",
-      blurb: "Myths and histories from the Americas: the Maya hero twins of the Popol Vuh, and the gilded man of Lake Guatavita who became El Dorado.",
-      videos: ["nxcTrVYjtcg", "e5QGFphahok"], shorts: ["5n38G3QJn9M", "Vb4cio3CA4M"] },
+      blurb: "Myths and histories from the Americas: the Maya hero twins of the Popol Vuh, the gilded man of Lake Guatavita who became El Dorado, and the buffalo jump of the northern Plains.",
+      videos: ["nxcTrVYjtcg", "e5QGFphahok", "8XpZAhOYXFk"], shorts: ["5n38G3QJn9M", "Vb4cio3CA4M", "NT7frMJDO1E"] },
     { id: "PLfrKqH2aX25Y", chip: "Underworld", name: "Underworld", emblem: "gate",
       blurb: "Journeys into the land of the dead, and the people and gods who went down on purpose.",
       videos: ["nxcTrVYjtcg"], shorts: ["5n38G3QJn9M"] },
@@ -194,7 +198,7 @@
     { id: "north",     name: "The North",            chip: "The North",        fit: [2.0, 55.5, 19.0, 67.5],    seal: [9.5, 62.0] },
     { id: "asia",      name: "Central & East Asia",  chip: "Asia",             fit: [44.0, 10.0, 126.0, 52.0],  seal: [72.0, 41.0] },
     { id: "pacific",   name: "The Pacific",          chip: "Pacific",          fit: [164.0, -33.0, -133.0, -1.0], seal: [-166.0, -15.0] },
-    { id: "americas",  name: "The Americas",         chip: "Americas",         fit: [-108.0, 2.0, -62.0, 23.0], seal: [-90.0, 17.0] },
+    { id: "americas",  name: "The Americas",         chip: "Americas",         fit: [-120.0, 2.0, -62.0, 54.0], seal: [-90.0, 17.0] },
     { id: "australia", name: "Australia",            chip: "Australia",        fit: [113.0, -38.0, 154.0, -12.0], seal: [134.0, -25.0] }
   ];
 
@@ -276,7 +280,14 @@
     { id: "emu-war", name: "The Emu War", place: "Campion, the wheatbelt of Western Australia",
       lat: -31.03, lon: 118.5, year: 1932, region: "australia", claim: "debate",
       text: "In November 1932 Major Meredith brought two soldiers, two Lewis guns and ten thousand rounds to the wheat farms around Campion, where veteran farmers were losing their crops to emus. His report claimed 986 birds for 9,860 rounds, exactly ten each, and historians doubt it. A bounty paid since 1923 recorded 57,034 claims in six months of 1934.",
-      videos: ["T1dXXCCkmfI"], shorts: ["hKaTreeUIps"] }
+      videos: ["T1dXXCCkmfI"], shorts: ["hKaTreeUIps"] },
+
+    // The practice lasted nearly six thousand years; `year` only places the pin's era and order, `when` is what
+    // gets printed. `record`: the text is about the cliff, the cairns and the bone layers.
+    { id: "buffalo-jump", name: "Head-Smashed-In Buffalo Jump", place: "Head-Smashed-In, Alberta, Canada",
+      lat: 49.71, lon: -113.65, year: -3800, when: "For nearly 6,000 years, into the 1800s", region: "americas", claim: "record",
+      text: "Hunters on foot drove bison over a sandstone cliff about ten metres high in the foothills of the Rocky Mountains. Lanes of stone cairns, more than ten kilometres of them, narrowed toward the edge, and the bones of nearly six thousand years of hunts still lie below in layers about ten metres deep.",
+      videos: ["8XpZAhOYXFk"], shorts: ["NT7frMJDO1E"] }
   ];
 
   // The three kinds of claim, worded as in the "How it's made" section.

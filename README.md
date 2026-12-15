@@ -36,7 +36,7 @@ Brojevi u „ledger“ bloku (`index.html`, sekcija About), medalje „Where the
 lista delova u sekciji Series (Part 1–4 i saga sa sva četiri dela) pišu se ručno.
 Redosled Shortova u sekciji Shorts je u `shortsOrder` na vrhu `main.js` (svi, najnoviji prvi); Short koji
 nije u toj listi se ne vidi na sajtu, iako je u `SHORTS`.
-Stanje 11. 12. 2026: 18 epizoda, 26 Shortova, 12 plejlisti (na YouTube-u 18 + 27 = 45: jedini neunet je `B0zRK9RlwdA`,
+Stanje 15. 12. 2026: 19 epizoda, 27 Shortova, 12 plejlisti (na YouTube-u 19 + 28 = 47: jedini neunet je `B0zRK9RlwdA`,
 drugi primerak Croesus Shorta `3I4feLCRJjg`, isti naslov i 53 s). El Dorado je i u plejlisti Kings, kao na YouTube-u. Saga (`IU1ZoHmM86U`, 15:51, slug `greek-gods-saga`) je u Series
 umesto najave, na pinu Greek Gods kao peti video i u plejlisti Greek Mythology; njen Short je `pAxDHruyTE0` (naslov
 na YouTube-u završava dvotačkom, na sajtu bez nje).
@@ -74,7 +74,7 @@ Hero je interaktivna ručno crtana mapa sveta: pin je mesto gde se priča iz vid
 počinje kao baner kanala; povremeno se podigne 15 do 18% od dna, da se vidi da se povlači, a klik
 ili tap ga povlači nagore i otkriva mapu (link sa `?tale=`, `?era=` ili `?region=` preskače baner).
 Tek tada se pod ploču dodaje red regija i dugme „Random tale”. Regije su Greece, Italy, Egypt & Near East,
-The North, Asia, Pacific, The Americas (Maje u Gvatemali i El Dorado u Kolumbiji; u nju ide svaka priča iz Amerika) i
+The North, Asia, Pacific, The Americas (Maje u Gvatemali, El Dorado u Kolumbiji i buffalo jump u Alberti; u nju ide svaka priča iz Amerika) i
 Australia (Emu War, Campion; ceo kontinent, odvojeno od Pacifika). Medalje „realms“ su i dalje 10: Australija je
 spojena sa Pacifikom u medalju „Oceania“. Svet se
 vidi kao po jedan pečat po regiji sa brojem priča; klik leti kamerom u regiju, gde je svaka priča
