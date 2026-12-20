@@ -5,7 +5,7 @@
 
   // ---------------------------------------------------------------------------
   // Data. IDs, titles, lengths and playlist membership were checked against
-  // YouTube on 2026-12-15. Adding an episode is one entry here.
+  // YouTube on 2026-12-20. Adding an episode is one entry here.
   //
   // An episode that is finished but not yet published has `soon: true` and no real YouTube ID: use
   // a key such as "soon-<slug>". The site then shows "Coming soon" instead of a link. When it goes
@@ -68,7 +68,10 @@
       hook: "A Titan swallowed his children so that none of them could overthrow him, and one got away. All four parts of the Greek Gods series in one story, from Cronus's prophecy to Hephaestus's net." },
     "8XpZAhOYXFk": { thumb: "buffalo-jump", dur: "6:03", label: "Alberta · Head-Smashed-In",
       title: "Wolf Hides, a Lost Calf's Cry and a Hidden Cliff: The Buffalo Jump Hunt",
-      hook: "With no horse and no rifle, hunters on the northern Plains did not chase the bison. They persuaded the herd toward a hidden sandstone cliff." }
+      hook: "With no horse and no rifle, hunters on the northern Plains did not chase the bison. They persuaded the herd toward a hidden sandstone cliff." },
+    "_LrnEwaxqnY": { thumb: "berlin-wall", dur: "13:17", label: "Berlin · 1961–1989",
+      title: "The Berlin Wall, the Cold War and Life in Divided Germany (1944–1990)",
+      hook: "It went up in one August night, along a line drawn on paper in 1944. Twenty-eight years later another sheet of paper, read a day early, opened it." }
   };
 
   var SHORTS = {
@@ -98,7 +101,8 @@
     "pAxDHruyTE0": "The Greek Gods in Under a Minute: Zeus, Poseidon, Hades, Hera, Athena, Aphrodite, and Six More",
     "Vb4cio3CA4M": "The Man Who Wrote Down El Dorado Went Hunting for Gold Himself",
     "EGkDfh1oqdk": "Hermes Said He Would Take Three Times as Many Chains, With Every God Looking On",
-    "NT7frMJDO1E": "How Hunters Moved a Bison Herd Without Chasing It"
+    "NT7frMJDO1E": "How Hunters Moved a Bison Herd Without Chasing It",
+    "hhebxxe78jg": "\"You Are Calling Me Because of This Nonsense?\" - The Night the Berlin Wall Opened"
   };
 
   var FEATURED = ["_eKElXW9Hk4", "aE1EFPZLo3E", "MZ5I5s2hapA", "DBGWroAot-4", "NHMGOOVNNk0", "nUQkW9Umv8M"];
@@ -139,7 +143,13 @@
       videos: ["ovdOrU00qX4"], shorts: ["CEVHoFV1ySs"] },
     { id: "PLEBO7vEBCib8", chip: "Kings", name: "Kings, Crowns & Conspiracies", emblem: "crown",
       blurb: "Thrones, the people who sat on them, and what it took to keep them alive.",
-      videos: ["ovdOrU00qX4", "e5QGFphahok", "HadHCOi3_3E"], shorts: ["Vb4cio3CA4M", "gZcaizyy3MU"] }
+      videos: ["ovdOrU00qX4", "e5QGFphahok", "HadHCOi3_3E"], shorts: ["Vb4cio3CA4M", "gZcaizyy3MU"] },
+    { id: "PLNjuysAEuKd8", chip: "Historical Events", name: "Historical Events", emblem: "scroll",
+      blurb: "Moments on the record that changed how people lived.",
+      videos: ["_LrnEwaxqnY"], shorts: ["hhebxxe78jg"] },
+    { id: "PLbpKUTtI3da0", chip: "Documentaries", name: "Documentaries", emblem: "film",
+      blurb: "Longer history documentaries, told in still pictures.",
+      videos: ["_LrnEwaxqnY"], shorts: ["hhebxxe78jg"] }
   ];
 
   // ---------------------------------------------------------------------------
@@ -195,6 +205,7 @@
     { id: "greece",    name: "Greece & the Aegean",  chip: "Greece",           fit: [19.2, 34.4, 28.0, 41.6],   seal: [22.6, 38.9] },
     { id: "italy",     name: "Italy",                chip: "Italy",            fit: [6.5, 36.3, 19.0, 47.3],    seal: [12.6, 42.8] },
     { id: "near-east", name: "Egypt & the Near East", chip: "Egypt & Near East", short: "Near East", fit: [23.0, 21.5, 48.5, 41.5], seal: [34.5, 30.6] },
+    { id: "central-europe", name: "Central Europe",  chip: "Central Europe",   fit: [3.0, 46.0, 22.0, 56.0],    seal: [13.0, 51.5] },
     { id: "north",     name: "The North",            chip: "The North",        fit: [2.0, 55.5, 19.0, 67.5],    seal: [9.5, 62.0] },
     { id: "asia",      name: "Central & East Asia",  chip: "Asia",             fit: [44.0, 10.0, 126.0, 52.0],  seal: [72.0, 41.0] },
     { id: "pacific",   name: "The Pacific",          chip: "Pacific",          fit: [164.0, -33.0, -133.0, -1.0], seal: [-166.0, -15.0] },
@@ -287,7 +298,13 @@
     { id: "buffalo-jump", name: "Head-Smashed-In Buffalo Jump", place: "Head-Smashed-In, Alberta, Canada",
       lat: 49.71, lon: -113.65, year: -3800, when: "For nearly 6,000 years, into the 1800s", region: "americas", claim: "record",
       text: "Hunters on foot drove bison over a sandstone cliff about ten metres high in the foothills of the Rocky Mountains. Lanes of stone cairns, more than ten kilometres of them, narrowed toward the edge, and the bones of nearly six thousand years of hunts still lie below in layers about ten metres deep.",
-      videos: ["8XpZAhOYXFk"], shorts: ["NT7frMJDO1E"] }
+      videos: ["8XpZAhOYXFk"], shorts: ["NT7frMJDO1E"] },
+
+    // The pin sits at the Bornholmer Strasse crossing, where the video opens and ends.
+    { id: "berlin-wall", name: "The Berlin Wall", place: "Bornholmer Strasse, Berlin, Germany",
+      lat: 52.55, lon: 13.40, year: 1961, when: "1961 to 1989", region: "central-europe", claim: "record",
+      text: "East Germany closed the line through Berlin with wire on the night of 13 August 1961, and the wall that followed stood for 28 years. On 9 November 1989 a new travel rule was read out a day too early, and at Bornholmer Strasse Lieutenant Colonel Harald Jäger raised the barrier for the crowd.",
+      videos: ["_LrnEwaxqnY"], shorts: ["hhebxxe78jg"] }
   ];
 
   // The three kinds of claim, worded as in the "How it's made" section.
