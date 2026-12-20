@@ -550,15 +550,15 @@
         // Finished but not published yet: nothing to link to.
         return '<article class="tm-video is-soon">' +
           '<span class="tm-thumb"><img src="img/thumbs/' + v.thumb + '.jpg" alt="" width="960" height="540" loading="lazy"><span class="tm-dur">' + v.dur + "</span></span>" +
-          '<div class="tm-video-body"><p class="tm-label">' + esc(v.label) + "</p><h4>" + esc(v.title) + "</h4>" +
-            '<span class="tm-soon">Coming soon to YouTube</span></div></article>';
+          '<div class="tm-video-body"><p class="tm-label">' + esc(v.label) + "</p><h4>" + esc(v.title) + "</h4></div>" +
+          '<span class="tm-soon">Coming soon to YouTube</span></article>';
       }
       return '<article class="tm-video">' +
         '<a class="tm-thumb" href="' + url + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' +
           '<img src="img/thumbs/' + v.thumb + '.jpg" alt="" width="960" height="540" loading="lazy"><span class="tm-dur">' + v.dur + "</span></a>" +
-        '<div class="tm-video-body"><p class="tm-label">' + esc(v.label) + "</p><h4>" + ext(url, esc(v.title)) + "</h4>" +
-          ext(url, '<svg class="btn-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch on YouTube', "btn btn-ink btn-small") +
-        "</div></article>";
+        '<div class="tm-video-body"><p class="tm-label">' + esc(v.label) + "</p><h4>" + ext(url, esc(v.title)) + "</h4></div>" +
+        ext(url, '<svg class="btn-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch on YouTube', "btn btn-ink btn-small") +
+        "</article>";
     }
     // Order matters in a 460px-tall panel: the video and its link come straight after the title,
     // so they are on screen without scrolling; the reading comes below them.

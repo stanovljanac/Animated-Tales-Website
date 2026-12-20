@@ -724,7 +724,7 @@ a.series-item:hover { transform: translateX(4px); box-shadow: -4px 0 0 var(--gol
 
 /* ---------- Panel: a side scroll on a wide plate, a bottom sheet on a phone ---------- */
 .tm-panel {
-  position: absolute; z-index: 6; top: 12px; right: 12px; bottom: 12px; width: min(360px, 42%);
+  position: absolute; z-index: 6; top: 12px; right: 12px; bottom: 12px; width: min(22.5rem, 46%);
   display: flex; flex-direction: column;
   background: var(--surface); color: var(--ink); border: 2px solid var(--ink); box-shadow: 5px 5px 0 var(--shade);
   transform: translateX(calc(100% + 28px)); opacity: 0; visibility: hidden;
@@ -750,8 +750,8 @@ a.series-item:hover { transform: translateX(4px); box-shadow: -4px 0 0 var(--gol
 .tm-claim[data-claim="tradition"] { --c: var(--gold-bright); }
 .tm-claim[data-claim="debate"] { --c: var(--storm); }
 .tm-text { margin: 0.65rem 0 1rem; font-size: 1rem; line-height: 1.5; }
-.tm-videos { display: grid; gap: 0.9rem; }
-.tm-video { display: grid; grid-template-columns: 124px minmax(0, 1fr); gap: 0.8rem; align-items: start; position: relative; }
+.tm-videos { display: grid; gap: 0.9rem; margin-top: 0.7rem; }
+.tm-video { display: grid; grid-template-columns: min(7.75rem, 40%) minmax(0, 1fr); gap: 0.6rem 0.8rem; align-items: start; position: relative; }
 .tm-thumb { position: relative; display: block; overflow: hidden; aspect-ratio: 16 / 9; background: var(--ink); border: 2px solid var(--ink); box-shadow: 3px 3px 0 var(--shade); }
 .tm-thumb img { width: 100%; height: 100%; object-fit: cover; }
 .tm-dur { position: absolute; right: 0.4rem; bottom: 0.4rem; padding: 0 0.4rem; background: var(--ink); color: var(--on-ink); font-weight: 700; font-size: 0.8rem; font-variant-numeric: tabular-nums; }
@@ -765,9 +765,10 @@ a.series-item:hover { transform: translateX(4px); box-shadow: -4px 0 0 var(--gol
 .tm-shorts li { font-size: 0.97rem; line-height: 1.35; padding-left: 0.9rem; position: relative; }
 .tm-shorts li::before { content: ""; position: absolute; left: 0; top: 0.5em; width: 5px; height: 5px; background: var(--gold-bright); transform: rotate(45deg); }
 .tm-nav {
-  position: sticky; bottom: 0; display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;
+  position: sticky; bottom: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem;
   margin: 1.2rem -1.1rem 0; padding: 0.65rem 1.1rem; background: var(--surface); border-top: 1.5px solid var(--line);
 }
+.tm-nav .btn, .tm-pos { white-space: nowrap; }
 .tm-nav .btn[disabled] { opacity: 0.4; cursor: default; transform: none; box-shadow: 2px 2px 0 var(--shade); }
 .tm-pos { font-family: var(--font-label); font-weight: 700; font-size: 0.9rem; letter-spacing: 0.04em; color: var(--ink-soft); }
 
@@ -838,7 +839,9 @@ a.series-item:hover { transform: translateX(4px); box-shadow: -4px 0 0 var(--gol
 .tm.is-phone .tm-seal-btn .tm-medal { width: 38px; height: 38px; margin: -19px 0 0 -19px; }
 .tm.is-phone .tm-medal svg { width: 18px; height: 18px; }
 
-.tm-video .btn { white-space: nowrap; padding: 0.32rem 0.7rem; font-size: 0.9rem; }
+/* The button has its own row under the picture and the title: beside the picture it was wider
+   than the column, and the panel scrolled sideways. */
+.tm-video .btn { grid-column: 1 / -1; justify-content: center; text-align: center; padding: 0.32rem 0.7rem; font-size: 0.9rem; }
 
 /* =====================================================================================
    Banner cover: the plate opens as the channel banner and rolls up to show the map.
@@ -906,8 +909,8 @@ a.series-item:hover { transform: translateX(4px); box-shadow: -4px 0 0 var(--gol
 /* A video that is finished but not yet published: same card, no link. */
 .tm-video.is-soon .tm-thumb { filter: saturate(0.85); }
 .tm-soon {
-  display: inline-block; padding: 0.3rem 0.7rem; border: 2px dashed var(--ink); color: var(--ink);
-  font-family: var(--font-label); font-weight: 700; font-size: 0.9rem; letter-spacing: 0.05em; white-space: nowrap;
+  grid-column: 1 / -1; text-align: center; display: inline-block; padding: 0.3rem 0.7rem; border: 2px dashed var(--ink); color: var(--ink);
+  font-family: var(--font-label); font-weight: 700; font-size: 0.9rem; letter-spacing: 0.05em;
 }
 
 /* ---------- Every episode as a plain list (home, episode pages, 404). Written by tools/make-pages.mjs,
