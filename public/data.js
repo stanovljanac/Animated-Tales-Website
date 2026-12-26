@@ -106,6 +106,7 @@
     "EGkDfh1oqdk": "Hermes Said He Would Take Three Times as Many Chains, With Every God Looking On",
     "NT7frMJDO1E": "How Hunters Moved a Bison Herd Without Chasing It",
     "hhebxxe78jg": "\"You Are Calling Me Because of This Nonsense?\" - The Night the Berlin Wall Opened",
+    "nymuB_wW3LY": "The Only Time East Germany and West Germany Played Each Other at Football",
     "5sV4NBUtrg4": "Columbus Fell Asleep, and His Flagship Ran Aground"
   };
 
@@ -156,10 +157,10 @@
       videos: ["ovdOrU00qX4", "e5QGFphahok", "HadHCOi3_3E"], shorts: ["Vb4cio3CA4M", "gZcaizyy3MU"] },
     { id: "PLNjuysAEuKd8", chip: "Historical Events", name: "Historical Events", emblem: "scroll",
       blurb: "Moments on the record that changed how people lived.",
-      videos: ["_LrnEwaxqnY"], shorts: ["hhebxxe78jg"] },
+      videos: ["_LrnEwaxqnY"], shorts: ["hhebxxe78jg", "nymuB_wW3LY"] },
     { id: "PLbpKUTtI3da0", chip: "Documentaries", name: "Documentaries", emblem: "film",
       blurb: "Longer history documentaries, told in still pictures.",
-      videos: ["_LrnEwaxqnY"], shorts: ["hhebxxe78jg"] }
+      videos: ["_LrnEwaxqnY"], shorts: ["hhebxxe78jg", "nymuB_wW3LY"] }
   ];
 
   // ---------------------------------------------------------------------------
@@ -314,7 +315,7 @@
     { id: "berlin-wall", name: "The Berlin Wall", place: "Bornholmer Strasse, Berlin, Germany",
       lat: 52.55, lon: 13.40, year: 1961, when: "1961 to 1989", region: "central-europe", claim: "record",
       text: "East Germany closed the line through Berlin with wire on the night of 13 August 1961, and the wall that followed stood for 28 years. On 9 November 1989 a new travel rule was read out a day too early, and at Bornholmer Strasse Lieutenant Colonel Harald Jäger raised the barrier for the crowd.",
-      videos: ["_LrnEwaxqnY"], shorts: ["hhebxxe78jg"] },
+      videos: ["_LrnEwaxqnY"], shorts: ["hhebxxe78jg", "nymuB_wW3LY"] },
 
     // Nobody has proven where the fort stood, so the pin sits at the most likely candidate, En Bas Saline on
     // Haiti's north coast, and `place` says so. `debate`: the text ends on the unproven site.
