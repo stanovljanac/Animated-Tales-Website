@@ -36,8 +36,8 @@ Brojevi u „ledger“ bloku (`index.html`, sekcija About), medalje „Where the
 lista delova u sekciji Series (Part 1–4 i saga sa sva četiri dela) pišu se ručno.
 Redosled Shortova u sekciji Shorts je u `shortsOrder` na vrhu `main.js` (svi, najnoviji prvi); Short koji
 nije u toj listi se ne vidi na sajtu, iako je u `SHORTS`.
-Stanje 20. 12. 2026: 20 epizoda, 28 Shortova, 16 plejlisti (na YouTube-u 20 + 29 = 49: jedini neunet je `B0zRK9RlwdA`,
-drugi primerak Croesus Shorta `3I4feLCRJjg`, isti naslov i 53 s). El Dorado je i u plejlisti Kings, kao na YouTube-u. Saga (`IU1ZoHmM86U`, 15:51, slug `greek-gods-saga`) je u Series
+Stanje 26. 12. 2026: 21 epizoda, 29 Shortova, 16 plejlisti (neuneti su `B0zRK9RlwdA`, drugi primerak Croesus Shorta
+`3I4feLCRJjg`, isti naslov i 53 s, i drugi Berlin Short `nymuB_wW3LY` od 22. 12.). El Dorado je i u plejlisti Kings, kao na YouTube-u. Saga (`IU1ZoHmM86U`, 15:51, slug `greek-gods-saga`) je u Series
 umesto najave, na pinu Greek Gods kao peti video i u plejlisti Greek Mythology; njen Short je `pAxDHruyTE0` (naslov
 na YouTube-u završava dvotačkom, na sajtu bez nje).
 
@@ -74,7 +74,7 @@ Hero je interaktivna ručno crtana mapa sveta: pin je mesto gde se priča iz vid
 počinje kao baner kanala; povremeno se podigne 15 do 18% od dna, da se vidi da se povlači, a klik
 ili tap ga povlači nagore i otkriva mapu (link sa `?tale=`, `?era=` ili `?region=` preskače baner).
 Tek tada se pod ploču dodaje red regija i dugme „Random tale”. Regije su Greece, Italy, Egypt & Near East,
-Central Europe (Berlinski zid), The North, Asia, Pacific, The Americas (Maje u Gvatemali, El Dorado u Kolumbiji i buffalo jump u Alberti; u nju ide svaka priča iz Amerika) i
+Central Europe (Berlinski zid), The North, Asia, Pacific, The Americas (Maje u Gvatemali, El Dorado u Kolumbiji, buffalo jump u Alberti i La Navidad na Haitiju; u nju ide svaka priča iz Amerika) i
 Australia (Emu War, Campion; ceo kontinent, odvojeno od Pacifika). Medalje „realms“ su i dalje 10: Australija je
 spojena sa Pacifikom u medalju „Oceania“. Svet se
 vidi kao po jedan pečat po regiji sa brojem priča; klik leti kamerom u regiju, gde je svaka priča
@@ -216,7 +216,7 @@ marathon `thumbnail.png`, sack-of-rome `night-when-rome-almost-fell/thumb.jpg`, 
 `thumbnail.png`, polynesian `Thumbnail2.jpeg`, harem-conspiracy `thumb.jpg`, croesus `thumb.png`.
 Za Týr lokalne verzije nema — uzet je `i.ytimg.com/vi/MZ5I5s2hapA/maxresdefault.jpg`.
 
-Thumbnaili za `greek-gods-4`, `hero-twins`, `substitute-king`, `el-dorado`, `mansa-musa`, `emu-war` i `greek-gods-saga` su `i.ytimg.com/vi/<ID>/maxresdefault.jpg`
+Thumbnaili za `greek-gods-4`, `hero-twins`, `substitute-king`, `el-dorado`, `mansa-musa`, `emu-war`, `la-navidad` i `greek-gods-saga` su `i.ytimg.com/vi/<ID>/maxresdefault.jpg`
 (960x540, isti `scale/crop` kao gore; substitute-king je upoređen sa YouTube-om i poklapa se).
 
 Kadrovi galerije: kronos = `greek-gods-part-1/shot03.mp4` na 8. sekundi, gleipnir =

@@ -5,7 +5,7 @@
 
   // ---------------------------------------------------------------------------
   // Data. IDs, titles, lengths and playlist membership were checked against
-  // YouTube on 2026-12-20. Adding an episode is one entry here.
+  // YouTube on 2026-12-26. Adding an episode is one entry here.
   //
   // An episode that is finished but not yet published has `soon: true` and no real YouTube ID: use
   // a key such as "soon-<slug>". The site then shows "Coming soon" instead of a link. When it goes
@@ -71,7 +71,10 @@
       hook: "With no horse and no rifle, hunters on the northern Plains did not chase the bison. They persuaded the herd toward a hidden sandstone cliff." },
     "_LrnEwaxqnY": { thumb: "berlin-wall", dur: "13:17", label: "Berlin · 1961–1989",
       title: "The Berlin Wall, the Cold War and Life in Divided Germany (1944–1990)",
-      hook: "It went up in one August night, along a line drawn on paper in 1944. Twenty-eight years later another sheet of paper, read a day early, opened it." }
+      hook: "It went up in one August night, along a line drawn on paper in 1944. Twenty-eight years later another sheet of paper, read a day early, opened it." },
+    "Ncd1rk0OauE": { thumb: "la-navidad", dur: "6:30", label: "Hispaniola · 1492–1493",
+      title: "Columbus Wrecked His Ship on Christmas and Built a Fort From It. Then It Vanished - La Navidad",
+      hook: "On Christmas Eve 1492 the Santa María slid onto a sandbank. Columbus had a fort built from her timbers and left thirty-nine men in it. Eleven months later he fired his cannons, and nothing answered." }
   };
 
   var SHORTS = {
@@ -102,7 +105,8 @@
     "Vb4cio3CA4M": "The Man Who Wrote Down El Dorado Went Hunting for Gold Himself",
     "EGkDfh1oqdk": "Hermes Said He Would Take Three Times as Many Chains, With Every God Looking On",
     "NT7frMJDO1E": "How Hunters Moved a Bison Herd Without Chasing It",
-    "hhebxxe78jg": "\"You Are Calling Me Because of This Nonsense?\" - The Night the Berlin Wall Opened"
+    "hhebxxe78jg": "\"You Are Calling Me Because of This Nonsense?\" - The Night the Berlin Wall Opened",
+    "5sV4NBUtrg4": "Columbus Fell Asleep, and His Flagship Ran Aground"
   };
 
   var FEATURED = ["_eKElXW9Hk4", "aE1EFPZLo3E", "MZ5I5s2hapA", "DBGWroAot-4", "NHMGOOVNNk0", "nUQkW9Umv8M"];
@@ -131,7 +135,7 @@
       videos: ["NHMGOOVNNk0"], shorts: ["hAbpc4Q_14Q", "u9WZwX3Iktw"] },
     { id: "PLCJ0-2X4_lHM", chip: "Mysteries", name: "Ancient Mysteries & Discoveries", emblem: "compass",
       blurb: "Things that look impossible for their time, and what is actually known about them.",
-      videos: ["_eKElXW9Hk4", "Mrai30wItZI", "e5QGFphahok"], shorts: ["Ci5iIipPjEk", "Vb4cio3CA4M"] },
+      videos: ["_eKElXW9Hk4", "Mrai30wItZI", "e5QGFphahok", "Ncd1rk0OauE"], shorts: ["Ci5iIipPjEk", "Vb4cio3CA4M", "5sV4NBUtrg4"] },
     { id: "PLJV7xQyHhydw", chip: "Battles", name: "History Battles", emblem: "helmet",
       blurb: "Armies, decisions and what they cost: Marathon, the Han war for horses, and the machine guns Australia sent against the emus.",
       videos: ["T1dXXCCkmfI", "NHMGOOVNNk0", "nUQkW9Umv8M"], shorts: ["hKaTreeUIps", "hAbpc4Q_14Q", "u9WZwX3Iktw"] },
@@ -139,8 +143,8 @@
       blurb: "Western Australia in 1932: wheat farmers, emus and two machine guns.",
       videos: ["T1dXXCCkmfI"], shorts: ["hKaTreeUIps"] },
     { id: "PLA7y22Sz8NpI", chip: "Americas", name: "Ancient Americas", emblem: "pyramid",
-      blurb: "Myths and histories from the Americas: the Maya hero twins of the Popol Vuh, the gilded man of Lake Guatavita who became El Dorado, and the buffalo jump of the northern Plains.",
-      videos: ["nxcTrVYjtcg", "e5QGFphahok", "8XpZAhOYXFk"], shorts: ["5n38G3QJn9M", "Vb4cio3CA4M", "NT7frMJDO1E"] },
+      blurb: "Myths and histories from the Americas: the Maya hero twins of the Popol Vuh, the gilded man of Lake Guatavita who became El Dorado, the buffalo jump of the northern Plains, and the fort Columbus built from his wrecked flagship.",
+      videos: ["nxcTrVYjtcg", "e5QGFphahok", "8XpZAhOYXFk", "Ncd1rk0OauE"], shorts: ["5n38G3QJn9M", "Vb4cio3CA4M", "NT7frMJDO1E", "5sV4NBUtrg4"] },
     { id: "PLfrKqH2aX25Y", chip: "Underworld", name: "Underworld", emblem: "gate",
       blurb: "Journeys into the land of the dead, and the people and gods who went down on purpose.",
       videos: ["nxcTrVYjtcg"], shorts: ["5n38G3QJn9M"] },
@@ -310,7 +314,14 @@
     { id: "berlin-wall", name: "The Berlin Wall", place: "Bornholmer Strasse, Berlin, Germany",
       lat: 52.55, lon: 13.40, year: 1961, when: "1961 to 1989", region: "central-europe", claim: "record",
       text: "East Germany closed the line through Berlin with wire on the night of 13 August 1961, and the wall that followed stood for 28 years. On 9 November 1989 a new travel rule was read out a day too early, and at Bornholmer Strasse Lieutenant Colonel Harald Jäger raised the barrier for the crowd.",
-      videos: ["_LrnEwaxqnY"], shorts: ["hhebxxe78jg"] }
+      videos: ["_LrnEwaxqnY"], shorts: ["hhebxxe78jg"] },
+
+    // Nobody has proven where the fort stood, so the pin sits at the most likely candidate, En Bas Saline on
+    // Haiti's north coast, and `place` says so. `debate`: the text ends on the unproven site.
+    { id: "la-navidad", name: "La Navidad", place: "En Bas Saline, northern Haiti (the most likely site)",
+      lat: 19.69, lon: -72.10, year: 1492, when: "1492 to 1493", region: "americas", claim: "debate",
+      text: "The Santa María ran onto a sandbank on Christmas Eve 1492. The people of the Taíno chief Guacanagarí saved her cargo, and Columbus had a fort built from her timbers and left thirty-nine men there, by his own count. When he came back in November 1493 it had burned to the ground and none of them was alive. Excavators at En Bas Saline found a large burned structure and Spanish pottery, but the site has not been proven.",
+      videos: ["Ncd1rk0OauE"], shorts: ["5sV4NBUtrg4"] }
   ];
 
   // The three kinds of claim, worded as in the "How it's made" section.
