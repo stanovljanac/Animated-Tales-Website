@@ -36,8 +36,8 @@ Brojevi u „ledger“ bloku (`index.html`, sekcija About), medalje „Where the
 lista delova u sekciji Series (Part 1–4 i saga sa sva četiri dela) pišu se ručno.
 Redosled Shortova u sekciji Shorts je u `shortsOrder` na vrhu `main.js` (svi, najnoviji prvi); Short koji
 nije u toj listi se ne vidi na sajtu, iako je u `SHORTS`.
-Stanje 26. 12. 2026: 21 epizoda, 30 Shortova, 16 plejlisti (jedini neunet je `B0zRK9RlwdA`, drugi primerak Croesus Shorta
-`3I4feLCRJjg`, isti naslov i 53 s). El Dorado je i u plejlisti Kings, kao na YouTube-u. Saga (`IU1ZoHmM86U`, 15:51, slug `greek-gods-saga`) je u Series
+Stanje 30. 12. 2026: 22 epizode, 31 Short, 16 plejlisti (neuneti su `B0zRK9RlwdA`, drugi primerak Croesus Shorta
+`3I4feLCRJjg`, isti naslov i 53 s, i treći Berlin Short `BrYYjo6fxPs` od 28. 12.). El Dorado je i u plejlisti Kings, kao na YouTube-u. Saga (`IU1ZoHmM86U`, 15:51, slug `greek-gods-saga`) je u Series
 umesto najave, na pinu Greek Gods kao peti video i u plejlisti Greek Mythology; njen Short je `pAxDHruyTE0` (naslov
 na YouTube-u završava dvotačkom, na sajtu bez nje).
 
@@ -73,7 +73,7 @@ Plejlista „Ancient Mesopotamia“ se na YouTube-u zove „Anicent Mesopotamia�
 Hero je interaktivna ručno crtana mapa sveta: pin je mesto gde se priča iz videa desila. Ploča
 počinje kao baner kanala; povremeno se podigne 15 do 18% od dna, da se vidi da se povlači, a klik
 ili tap ga povlači nagore i otkriva mapu (link sa `?tale=`, `?era=` ili `?region=` preskače baner).
-Tek tada se pod ploču dodaje red regija i dugme „Random tale”. Regije su Greece, Italy, Egypt & Near East,
+Tek tada se pod ploču dodaje red regija i dugme „Random tale”. Regije su Greece, Italy (Rim i Pompeja), Egypt & Near East,
 Central Europe (Berlinski zid), The North, Asia, Pacific, The Americas (Maje u Gvatemali, El Dorado u Kolumbiji, buffalo jump u Alberti i La Navidad na Haitiju; u nju ide svaka priča iz Amerika) i
 Australia (Emu War, Campion; ceo kontinent, odvojeno od Pacifika). Medalje „realms“ su i dalje 10: Australija je
 spojena sa Pacifikom u medalju „Oceania“. Svet se
@@ -214,6 +214,7 @@ Izvor svakog thumbnaila je onaj koji je stvarno na YouTube-u (upoređeno sa `i.y
 marathon `thumbnail.png`, sack-of-rome `night-when-rome-almost-fell/thumb.jpg`, heavenly-horses
 `thumb.png`, greek-gods-1 `thumbnail.jpeg`, greek-gods-2 `thumbnail2.jpg`, antikythera
 `thumbnail.png`, polynesian `Thumbnail2.jpeg`, harem-conspiracy `thumb.jpg`, croesus `thumb.png`.
+pompeii `thumb2.jpg` (30. 12. 2026; na YouTube-u traje test tri thumbnaila, ovaj ide uz glavni naslov).
 Za Týr lokalne verzije nema — uzet je `i.ytimg.com/vi/MZ5I5s2hapA/maxresdefault.jpg`.
 
 Thumbnaili za `greek-gods-4`, `hero-twins`, `substitute-king`, `el-dorado`, `mansa-musa`, `emu-war`, `la-navidad` i `greek-gods-saga` su `i.ytimg.com/vi/<ID>/maxresdefault.jpg`

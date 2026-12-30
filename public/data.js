@@ -74,7 +74,10 @@
       hook: "It went up in one August night, along a line drawn on paper in 1944. Twenty-eight years later another sheet of paper, read a day early, opened it." },
     "Ncd1rk0OauE": { thumb: "la-navidad", dur: "6:30", label: "Hispaniola · 1492–1493",
       title: "Columbus Wrecked His Ship on Christmas and Built a Fort From It. Then It Vanished - La Navidad",
-      hook: "On Christmas Eve 1492 the Santa María slid onto a sandbank. Columbus had a fort built from her timbers and left thirty-nine men in it. Eleven months later he fired his cannons, and nothing answered." }
+      hook: "On Christmas Eve 1492 the Santa María slid onto a sandbank. Columbus had a fort built from her timbers and left thirty-nine men in it. Eleven months later he fired his cannons, and nothing answered." },
+    "bCKdt4r6yrw": { thumb: "pompeii", dur: "10:48", label: "Pompeii · AD 79",
+      title: "Pompeii: The 79 AD Eruption of Vesuvius — Who Escaped, Who Stayed & What DNA Revealed",
+      hook: "For about eighteen hours it rained stones, and for much of that time a person could still walk away. Many did. So who were the people found in the ash, and why did they stay?" }
   };
 
   var SHORTS = {
@@ -107,7 +110,8 @@
     "NT7frMJDO1E": "How Hunters Moved a Bison Herd Without Chasing It",
     "hhebxxe78jg": "\"You Are Calling Me Because of This Nonsense?\" - The Night the Berlin Wall Opened",
     "nymuB_wW3LY": "The Only Time East Germany and West Germany Played Each Other at Football",
-    "5sV4NBUtrg4": "Columbus Fell Asleep, and His Flagship Ran Aground"
+    "5sV4NBUtrg4": "Columbus Fell Asleep, and His Flagship Ran Aground",
+    "V52_hsFqGxk": "It Rained Stones on Pompeii for About Eighteen Hours"
   };
 
   var FEATURED = ["_eKElXW9Hk4", "aE1EFPZLo3E", "MZ5I5s2hapA", "DBGWroAot-4", "NHMGOOVNNk0", "nUQkW9Umv8M"];
@@ -123,8 +127,8 @@
       blurb: "Marathon, the oracle at Delphi and a machine pulled out of a shipwreck.",
       videos: ["_eKElXW9Hk4", "hsGI3xlJ-SY", "nUQkW9Umv8M"], shorts: ["SQWGCcpbR3s", "3I4feLCRJjg", "YJXu48VsENg", "b3Q45EOYVik"] },
     { id: "PLc1nD6MP3I24", chip: "Rome", name: "Rome History", emblem: "aquila",
-      blurb: "The night the Gauls walked into Rome, and how close the city came to ending there.",
-      videos: ["_1h_EAjb_wk"], shorts: ["qAfoX8bUg_k"] },
+      blurb: "The night the Gauls walked into Rome, and the two days in which Vesuvius buried Pompeii.",
+      videos: ["_1h_EAjb_wk", "bCKdt4r6yrw"], shorts: ["qAfoX8bUg_k", "V52_hsFqGxk"] },
     { id: "PLMwghrro-9SQ", chip: "Egypt", name: "Egypt Stories", emblem: "ankh",
       blurb: "Pharaohs, a palace plot and its papyrus records, and the gold a king of Mali brought to medieval Cairo.",
       videos: ["DBGWroAot-4", "HadHCOi3_3E"], shorts: ["2vnd3hiaP2U", "gZcaizyy3MU"] },
@@ -160,7 +164,7 @@
       videos: ["_LrnEwaxqnY"], shorts: ["hhebxxe78jg", "nymuB_wW3LY"] },
     { id: "PLbpKUTtI3da0", chip: "Documentaries", name: "Documentaries", emblem: "film",
       blurb: "Longer history documentaries, told in still pictures.",
-      videos: ["_LrnEwaxqnY"], shorts: ["hhebxxe78jg", "nymuB_wW3LY"] }
+      videos: ["_LrnEwaxqnY", "bCKdt4r6yrw"], shorts: ["hhebxxe78jg", "nymuB_wW3LY", "V52_hsFqGxk"] }
   ];
 
   // ---------------------------------------------------------------------------
@@ -322,7 +326,13 @@
     { id: "la-navidad", name: "La Navidad", place: "En Bas Saline, northern Haiti (the most likely site)",
       lat: 19.69, lon: -72.10, year: 1492, when: "1492 to 1493", region: "americas", claim: "debate",
       text: "The Santa María ran onto a sandbank on Christmas Eve 1492. The people of the Taíno chief Guacanagarí saved her cargo, and Columbus had a fort built from her timbers and left thirty-nine men there, by his own count. When he came back in November 1493 it had burned to the ground and none of them was alive. Excavators at En Bas Saline found a large burned structure and Spanish pottery, but the site has not been proven.",
-      videos: ["Ncd1rk0OauE"], shorts: ["5sV4NBUtrg4"] }
+      videos: ["Ncd1rk0OauE"], shorts: ["5sV4NBUtrg4"] },
+
+    // No month in the text: the video itself says the traditional August date was probably wrong.
+    { id: "pompeii", name: "The last hours of Pompeii", place: "Pompeii, on the Bay of Naples, Italy",
+      lat: 40.75, lon: 14.49, year: 79, region: "italy", claim: "record",
+      text: "In the year 79 Vesuvius rained stones on Pompeii for about eighteen hours before the worst came. For much of that time people could still leave, and many did. The bodies of about 1,150 who were there at the end have been found. In 2024 ancient DNA showed that the adult with the golden bracelet, long believed to be a mother holding her child, was a man who was not related to the child.",
+      videos: ["bCKdt4r6yrw"], shorts: ["V52_hsFqGxk"] }
   ];
 
   // The three kinds of claim, worded as in the "How it's made" section.
